@@ -1,0 +1,96 @@
+@use '../abstracts' as a;
+
+@page {
+  margin: 15mm;
+}
+
+@media print {
+  :root {
+    --color-surface: #fff;
+    --color-panel: #fff;
+    --color-panel-hover: var(--color-panel);
+    --color-text: #181818;
+    --color-muted: #444;
+    --color-accent: #181818;
+    --color-border: #b8b8b8;
+    --color-accent-hover: var(--color-border);
+    --section-gap: #{a.$space-6};
+
+    color-scheme: light;
+  }
+
+  body {
+    display: block;
+    min-height: auto;
+    font-size: 11pt;
+  }
+
+  .page {
+    max-width: none;
+    padding: 0;
+  }
+
+  .header,
+  .footer,
+  .filters,
+  .button,
+  .cta-banner,
+  .course-cta-card,
+  .course-card__picture,
+  .form-container {
+    display: none;
+  }
+
+  .hero,
+  .course-details,
+  .course-section,
+  .course-hero,
+  .enrollment-section,
+  .enrollment-section__layout {
+    display: block;
+    min-height: auto;
+    padding: 0;
+  }
+
+  .hero-card,
+  .course-section,
+  .enrollment-section__layout {
+    margin-block-start: var(--section-gap);
+  }
+
+  h1,
+  h2,
+  h3 {
+    break-after: avoid;
+  }
+
+  .course-section__title {
+    margin-block-end: a.$space-2;
+  }
+
+  .course-list,
+  .course-grid,
+  .outcomes-list,
+  .reviews-grid {
+    @include a.grid(2, a.$space-3);
+  }
+
+  .outcomes-list__item {
+    padding: a.$space-2;
+  }
+
+  .course-card,
+  .review-card,
+  .instructor-card,
+  .selected-course-card {
+    padding: a.$space-3;
+    border: 1px solid var(--color-border);
+    break-inside: avoid;
+  }
+
+  a[href^='http://']::after,
+  a[href^='https://']::after {
+    content: ' (' attr(href) ')';
+    font-size: 9pt;
+  }
+}

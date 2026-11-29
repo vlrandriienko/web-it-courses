@@ -1,0 +1,31 @@
+@use '../abstracts' as a;
+
+@each $key, $value in a.$spacing-utilities {
+  .u-mt-#{$key} {
+    margin-block-start: $value !important;
+  }
+
+  .u-mb-#{$key} {
+    margin-block-end: $value !important;
+  }
+
+  .u-p-#{$key} {
+    padding: $value !important;
+  }
+}
+
+.u-hidden,
+[hidden] {
+  display: none !important;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}

@@ -62,7 +62,7 @@
       <div class="enrollment-section__layout">
         <!-- Форма з особистими даними студента -->
         <section class="form-container" aria-labelledby="form-title">
-          <h2 class="form-container__title" id="form-title" data-i18n="enrollment.form">Enrollment form</h2>
+          <h2 class="form-container__title u-mb-6" id="form-title" data-i18n="enrollment.form">Enrollment form</h2>
 
           <form class="enrollment-form" action="form.html" method="post" aria-describedby="enrollment-note">
             <p class="enrollment-form__note" id="enrollment-note" data-i18n="enrollment.demoNote">This is a demo. Your details stay on this page.</p>
@@ -88,14 +88,14 @@
               Complete enrollment
             </button>
           </form>
-          <p class="form-container__status" role="status" id="enrollment-status"></p>
+          <p class="form-container__status u-mt-6" role="status" id="enrollment-status"></p>
           <template id="enrollment-confirmation">
             <span data-i18n="enrollment.demoSuccess">Demo enrollment complete.</span>
           </template>
         </section>
 
         <!-- Картка вибраного курсу -->
-        <aside class="selected-course-card" aria-label="Selected course summary" data-i18n-aria-label="enrollment.accessibleSelectedCourseSummary">
+        <aside class="selected-course-card motion-appear" aria-label="Selected course summary" data-i18n-aria-label="enrollment.accessibleSelectedCourseSummary">
           <span class="selected-course-card__badge" data-i18n="enrollment.selectedCourseCardBadge">Selected course</span>
           <h2 class="selected-course-card__title" data-i18n="enrollment.selectedCourseCardTitle">Frontend Development</h2>
           <p class="selected-course-card__author" data-i18n="enrollment.selectedCourseCardAuthor">by Emma Wilson</p>

@@ -47,3 +47,9 @@
   border-radius: f.rem($radius);
   background: var(--color-panel);
 }
+
+@mixin transition($properties...) {
+  transition-property: $properties;
+  transition-duration: v.$motion-fast;
+  transition-timing-function: v.$motion-easing;
+}

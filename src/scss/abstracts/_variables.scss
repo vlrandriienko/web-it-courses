@@ -27,6 +27,24 @@ $space-8: 32px;
 $space-10: 40px;
 $space-12: 48px;
 $section-gap-wide: 64px;
+$spacing-utilities: (
+  0: 0,
+  1: $space-1,
+  2: $space-2,
+  3: $space-3,
+  4: $space-4,
+  5: $space-5,
+  6: $space-6,
+  8: $space-8,
+  10: $space-10,
+  12: $space-12,
+);
+
+// Тривалість переходів та появи елементів.
+$motion-fast: 160ms;
+$motion-normal: 240ms;
+$motion-slow: 320ms;
+$motion-easing: cubic-bezier(0.2, 0, 0, 1);
 
 // Розміри компонентів.
 $radius-control: 8px;

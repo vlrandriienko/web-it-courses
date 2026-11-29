@@ -27,10 +27,8 @@
   }
 }
 
-.form-container,
-.selected-course-card {
+.form-container {
   @include a.panel(var(--panel-padding));
-  @include a.flex(column, flex-start, stretch, a.$space-6);
 }
 
 .enrollment-form__note,
@@ -43,7 +41,8 @@
 }
 
 .selected-course-card {
-  gap: a.$space-3;
+  @include a.panel(var(--panel-padding));
+  @include a.flex(column, flex-start, stretch, a.$space-3);
 
   &__badge {
     @include a.text-style(14px, 20px, 600);
