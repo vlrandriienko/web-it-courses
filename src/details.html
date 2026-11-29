@@ -4,8 +4,8 @@
   <!-- Метадані документа та налаштування відображення -->
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <!-- Пропорційне масштабування зображень у вузькому вікні -->
-  <link rel="stylesheet" href="styles/images.css">
+  <!-- Спільна точка входу SCSS -->
+  <link rel="stylesheet" href="scss/main.scss">
   <title data-i18n="details.title">Frontend Development | Codeva</title>
   <meta name="description" content="Learn to build modern, responsive websites using HTML, CSS and JavaScript.">
   <script type="module" src="./course-pages.js"></script>
@@ -33,7 +33,7 @@
       <span class="header__logo-text">Codeva</span>
     </a>
 
-    <nav class="nav" aria-label="Main Navigation" data-i18n-aria-label="header.accessibleMainNavigation">
+    <nav class="nav nav--desktop" aria-label="Main Navigation" data-i18n-aria-label="header.accessibleMainNavigation">
       <ul class="nav__list">
         <li class="nav__item">
           <a class="nav__link" href="index.html" data-i18n="nav.home">Home</a>
@@ -43,11 +43,28 @@
         </li>
       </ul>
     </nav>
+
+    <details class="nav nav--mobile">
+      <summary class="nav__toggle">
+        <span aria-hidden="true">&#9776;</span>
+        <span class="visually-hidden" data-i18n="header.menu">Menu</span>
+      </summary>
+      <nav class="nav__menu" aria-label="Main Navigation" data-i18n-aria-label="header.accessibleMainNavigation">
+        <ul class="nav__list">
+          <li class="nav__item">
+            <a class="nav__link" href="index.html" data-i18n="nav.home">Home</a>
+          </li>
+          <li class="nav__item">
+            <a class="nav__link" href="list.html" data-i18n="nav.courses">Courses</a>
+          </li>
+        </ul>
+      </nav>
+    </details>
   </header>
   <!-- Кінець EJS:header -->
 
   <!-- Основний вміст сторінки курсу -->
-  <main>
+  <main class="page">
     <div class="course-details">
       <!-- Вступний блок: назва, характеристики та запис на курс -->
       <div class="course-hero">
@@ -97,7 +114,7 @@
       <!-- Інформація про викладача -->
       <section class="course-section" aria-labelledby="instructor-title">
         <h2 class="course-section__title" id="instructor-title" data-i18n="details.instructor">Instructor</h2>
-        <article class="instructor-card">
+        <article class="instructor-card course-section__instructor">
           <!-- Аватар викладача: три розміри у WebP та JPG -->
           <picture class="instructor-card__picture" data-frontend-only>
             <source type="image/webp" srcset="assets/img/instructor-80.webp 80w, assets/img/instructor-160.webp 160w, assets/img/instructor-320.webp 320w" sizes="80px">

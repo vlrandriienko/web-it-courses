@@ -1,0 +1,35 @@
+@use '../abstracts' as a;
+
+:root {
+  --page-gutter: #{a.$gutter-xs};
+  --section-gap: #{a.$space-10};
+  --panel-padding: #{a.$space-6};
+
+  @include a.media-up(sm) {
+    --page-gutter: #{a.$gutter-sm};
+  }
+
+  @include a.media-up(md) {
+    --page-gutter: #{a.$gutter-md};
+    --section-gap: #{a.$space-12};
+    --panel-padding: #{a.$space-8};
+  }
+
+  @include a.media-up(lg) {
+    --page-gutter: #{a.$gutter-lg};
+    --section-gap: #{a.$section-gap-wide};
+  }
+}
+
+body {
+  @include a.flex(column);
+
+  min-height: 100vh;
+}
+
+.page {
+  @include a.container;
+
+  flex: 1;
+  padding-block: var(--section-gap);
+}

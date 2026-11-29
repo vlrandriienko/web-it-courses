@@ -1,0 +1,35 @@
+@use '../abstracts' as a;
+
+.filters {
+  &__list {
+    @include a.flex(row, flex-start, center, a.$space-2);
+
+    flex-wrap: wrap;
+
+    @include a.media-up(md) {
+      gap: a.$space-3;
+    }
+  }
+
+  &__btn {
+    min-height: a.rem(a.$control-height);
+    padding-inline: a.$space-5;
+    border: 0;
+    border-radius: a.rem(a.$radius-control);
+    background: var(--color-panel);
+    cursor: pointer;
+
+    &:hover {
+      background: var(--color-panel-hover);
+    }
+
+    &--active {
+      background: var(--color-accent);
+      color: var(--color-on-accent);
+
+      &:hover {
+        background: var(--color-accent-hover);
+      }
+    }
+  }
+}

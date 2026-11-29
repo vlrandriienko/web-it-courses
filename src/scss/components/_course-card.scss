@@ -1,0 +1,81 @@
+@use '../abstracts' as a;
+
+.course-card {
+  @include a.panel(a.$card-inset, a.$radius-control);
+  @include a.flex(column, flex-start, stretch, a.$space-3);
+
+  position: relative;
+  isolation: isolate;
+
+  &:focus-within {
+    box-shadow: inset 0 0 0 1px var(--color-accent-hover);
+    background: var(--color-panel-hover);
+  }
+
+  @media (hover: hover) {
+    &:hover {
+      box-shadow: inset 0 0 0 1px var(--color-accent-hover);
+      background: var(--color-panel-hover);
+    }
+  }
+
+  @media (hover: hover) and (prefers-reduced-motion: no-preference) {
+    transition: transform 160ms ease-out;
+
+    &:hover {
+      transform: translateY(-#{a.$space-1});
+    }
+  }
+
+  &__img {
+    width: 100%;
+    aspect-ratio: 17 / 9;
+    border-radius: a.rem(a.$radius-control);
+    object-fit: cover;
+  }
+
+  &__body {
+    @include a.flex(column, flex-start, flex-start, a.$space-3);
+
+    flex: 1;
+  }
+
+  &__category {
+    @include a.text-style(13px, 20px, 600);
+
+    color: var(--color-accent);
+  }
+
+  &__link {
+    text-decoration: none;
+
+    // Розширюємо область кліку посилання на всю картку.
+    &::after {
+      position: absolute;
+      inset: 0;
+      content: '';
+    }
+
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+
+  &__author,
+  &__duration {
+    color: var(--color-muted);
+  }
+
+  &__meta {
+    @include a.flex(row, flex-start, center, a.$space-4);
+    @include a.text-style(14px, 20px);
+
+    flex-wrap: wrap;
+  }
+
+  &__button {
+    position: relative;
+    z-index: 1;
+    margin-block-start: auto;
+  }
+}

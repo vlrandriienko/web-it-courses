@@ -1,0 +1,28 @@
+@use '../abstracts' as a;
+
+.courses-intro {
+  @include a.flex(column, flex-start, stretch, a.$space-4);
+
+  margin-block-end: var(--section-gap);
+
+  &__description {
+    max-width: a.rem(440px);
+    color: var(--color-muted);
+  }
+}
+
+.courses-grid-section__title {
+  margin-block-end: a.$space-6;
+
+  @include a.media-up(lg) {
+    margin-block-end: a.$space-8;
+  }
+}
+
+.filters {
+  margin-block-start: a.$space-6;
+
+  @include a.media-up(lg) {
+    margin-block-start: a.$space-12;
+  }
+}

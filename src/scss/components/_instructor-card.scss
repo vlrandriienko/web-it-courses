@@ -1,0 +1,33 @@
+@use '../abstracts' as a;
+
+.instructor-card {
+  @include a.panel(a.$space-5, a.$radius-tile);
+  @include a.flex(row, flex-start, flex-start, a.$space-4);
+
+  &__picture {
+    flex: 0 0 a.$avatar-size;
+  }
+
+  &__avatar {
+    width: a.$avatar-size;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    object-fit: cover;
+  }
+
+  &__info {
+    @include a.flex(column, flex-start, stretch, a.$space-2);
+
+    min-width: 0;
+  }
+
+  &__role,
+  &__bio {
+    color: var(--color-muted);
+  }
+
+  @include a.media-up(md) {
+    gap: a.$space-6;
+    padding: a.$space-6;
+  }
+}

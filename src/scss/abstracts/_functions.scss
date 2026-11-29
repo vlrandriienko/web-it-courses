@@ -1,0 +1,10 @@
+@use 'sass:color';
+@use 'sass:math';
+
+@function rem($length) {
+  @return math.div($length, 16px) * 1rem;
+}
+
+@function tint($base, $weight) {
+  @return color.mix(white, $base, $weight);
+}

@@ -36,6 +36,11 @@ export default defineConfig({
   base: './',
   // EJS обробляється на сервері розробки та під час збирання готових HTML-сторінок.
   plugins: [renderEjsPages()],
+  css: {
+    preprocessorOptions: {
+      scss: { api: 'modern-compiler' },
+    },
+  },
   build: {
     outDir: '../dist',
     emptyOutDir: true,

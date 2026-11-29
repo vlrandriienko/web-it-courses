@@ -1,0 +1,26 @@
+@use '../abstracts' as a;
+
+.header {
+  @include a.container;
+  @include a.flex(row, space-between, center, a.$space-4);
+
+  position: relative;
+  z-index: 1;
+  min-height: a.rem(72px);
+
+  &__logo {
+    @include a.text-style(24px, 29px, 700);
+
+    text-decoration: none;
+  }
+
+  @include a.media-up(md) {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    min-height: a.rem(84px);
+
+    &__logo {
+      justify-self: start;
+    }
+  }
+}

@@ -160,6 +160,7 @@
   },
   "header": {
     "accessibleCodevaHomePage": "Codeva Home Page",
-    "accessibleMainNavigation": "Main Navigation"
+    "accessibleMainNavigation": "Main Navigation",
+    "menu": "Menu"
   }
 }

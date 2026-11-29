@@ -1,0 +1,39 @@
+$surface: #121218;
+$panel: #1c1c24;
+$text: #f5f5f7;
+$muted: #a1a1b0;
+$accent: #e83e8c;
+$accent-hover: #f04b99;
+$error: #ff7676;
+$focus: #9fbcff;
+$font: 'Inter Variable', system-ui, sans-serif;
+
+// Сітка й поля контейнера.
+$breakpoints: (sm: 360px, md: 768px, lg: 1280px);
+$content-width: 1200px;
+$gutter-xs: 12px;
+$gutter-sm: 16px;
+$gutter-md: 24px;
+$gutter-lg: 40px;
+
+// Шкала відступів.
+$space-1: 4px;
+$space-2: 8px;
+$space-3: 12px;
+$space-4: 16px;
+$space-5: 20px;
+$space-6: 24px;
+$space-8: 32px;
+$space-10: 40px;
+$space-12: 48px;
+$section-gap-wide: 64px;
+
+// Розміри компонентів.
+$radius-control: 8px;
+$radius-tile: 12px;
+$radius-panel: 16px;
+$control-height: 44px;
+$button-height: 64px;
+$input-height: 50px;
+$avatar-size: 80px;
+$card-inset: $space-5;

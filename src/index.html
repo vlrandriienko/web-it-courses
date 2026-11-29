@@ -4,8 +4,8 @@
   <!-- Метадані документа та налаштування відображення -->
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <!-- Пропорційне масштабування зображень у вузькому вікні -->
-  <link rel="stylesheet" href="styles/images.css">
+  <!-- Спільна точка входу SCSS -->
+  <link rel="stylesheet" href="scss/main.scss">
   <title data-i18n="home.title">Codeva | Learn. Build. Grow.</title>
   <meta name="description" content="Build practical IT skills with expert-led online courses designed for your growth.">
 </head>
@@ -18,7 +18,7 @@
       <span class="header__logo-text">Codeva</span>
     </a>
 
-    <nav class="nav" aria-label="Main Navigation" data-i18n-aria-label="header.accessibleMainNavigation">
+    <nav class="nav nav--desktop" aria-label="Main Navigation" data-i18n-aria-label="header.accessibleMainNavigation">
       <ul class="nav__list">
         <li class="nav__item">
           <a class="nav__link nav__link--active" href="index.html" aria-current="page" data-i18n="nav.home">Home</a>
@@ -28,11 +28,28 @@
         </li>
       </ul>
     </nav>
+
+    <details class="nav nav--mobile">
+      <summary class="nav__toggle">
+        <span aria-hidden="true">&#9776;</span>
+        <span class="visually-hidden" data-i18n="header.menu">Menu</span>
+      </summary>
+      <nav class="nav__menu" aria-label="Main Navigation" data-i18n-aria-label="header.accessibleMainNavigation">
+        <ul class="nav__list">
+          <li class="nav__item">
+            <a class="nav__link nav__link--active" href="index.html" aria-current="page" data-i18n="nav.home">Home</a>
+          </li>
+          <li class="nav__item">
+            <a class="nav__link" href="list.html" data-i18n="nav.courses">Courses</a>
+          </li>
+        </ul>
+      </nav>
+    </details>
   </header>
   <!-- Кінець EJS:header -->
 
   <!-- Основний вміст головної сторінки -->
-  <main>
+  <main class="page">
     <!-- Вступний блок головної сторінки -->
     <section class="hero" aria-labelledby="hero-title">
       <div class="hero__content">
@@ -70,10 +87,10 @@
           <!-- Початок EJS:course-card {"course":"frontend"} -->
           <!-- Спільна картка курсу: дані передаються в EJS через об’єкт course -->
           <article class="course-card">
-            <!-- Адаптивне зображення: до 680 px; у вузькому вікні враховані відступи сторінки та списку -->
+            <!-- Ширина зображення враховує поля контейнера, проміжки сітки та відступи картки. -->
             <picture class="course-card__picture">
-              <source type="image/webp" srcset="assets/img/course-preview-340.webp 340w, assets/img/course-preview-680.webp 680w, assets/img/course-preview-1360.webp 1360w" sizes="(min-width: 736px) 680px, calc(100vw - 56px)">
-              <img class="course-card__img" src="assets/img/course-preview-680.jpg" srcset="assets/img/course-preview-340.jpg 340w, assets/img/course-preview-680.jpg 680w, assets/img/course-preview-1360.jpg 1360w" sizes="(min-width: 736px) 680px, calc(100vw - 56px)" width="680" height="360" alt="" loading="lazy">
+              <source type="image/webp" srcset="assets/img/course-preview-340.webp 340w, assets/img/course-preview-680.webp 680w, assets/img/course-preview-1360.webp 1360w" sizes="(min-width: 1280px) 344px, (min-width: 768px) calc(50vw - 76px), (min-width: 360px) calc(100vw - 72px), calc(100vw - 64px)">
+              <img class="course-card__img" src="assets/img/course-preview-680.jpg" srcset="assets/img/course-preview-340.jpg 340w, assets/img/course-preview-680.jpg 680w, assets/img/course-preview-1360.jpg 1360w" sizes="(min-width: 1280px) 344px, (min-width: 768px) calc(50vw - 76px), (min-width: 360px) calc(100vw - 72px), calc(100vw - 64px)" width="680" height="360" alt="" loading="lazy">
             </picture>
             <!-- Назва, автор, рейтинг і посилання на сторінку курсу -->
             <div class="course-card__body">
@@ -97,10 +114,10 @@
           <!-- Початок EJS:course-card {"course":"uiux"} -->
           <!-- Спільна картка курсу: дані передаються в EJS через об’єкт course -->
           <article class="course-card">
-            <!-- Адаптивне зображення: до 680 px; у вузькому вікні враховані відступи сторінки та списку -->
+            <!-- Ширина зображення враховує поля контейнера, проміжки сітки та відступи картки. -->
             <picture class="course-card__picture">
-              <source type="image/webp" srcset="assets/img/course-preview-340.webp 340w, assets/img/course-preview-680.webp 680w, assets/img/course-preview-1360.webp 1360w" sizes="(min-width: 736px) 680px, calc(100vw - 56px)">
-              <img class="course-card__img" src="assets/img/course-preview-680.jpg" srcset="assets/img/course-preview-340.jpg 340w, assets/img/course-preview-680.jpg 680w, assets/img/course-preview-1360.jpg 1360w" sizes="(min-width: 736px) 680px, calc(100vw - 56px)" width="680" height="360" alt="" loading="lazy">
+              <source type="image/webp" srcset="assets/img/course-preview-340.webp 340w, assets/img/course-preview-680.webp 680w, assets/img/course-preview-1360.webp 1360w" sizes="(min-width: 1280px) 344px, (min-width: 768px) calc(50vw - 76px), (min-width: 360px) calc(100vw - 72px), calc(100vw - 64px)">
+              <img class="course-card__img" src="assets/img/course-preview-680.jpg" srcset="assets/img/course-preview-340.jpg 340w, assets/img/course-preview-680.jpg 680w, assets/img/course-preview-1360.jpg 1360w" sizes="(min-width: 1280px) 344px, (min-width: 768px) calc(50vw - 76px), (min-width: 360px) calc(100vw - 72px), calc(100vw - 64px)" width="680" height="360" alt="" loading="lazy">
             </picture>
             <!-- Назва, автор, рейтинг і посилання на сторінку курсу -->
             <div class="course-card__body">
@@ -124,10 +141,10 @@
           <!-- Початок EJS:course-card {"course":"python"} -->
           <!-- Спільна картка курсу: дані передаються в EJS через об’єкт course -->
           <article class="course-card">
-            <!-- Адаптивне зображення: до 680 px; у вузькому вікні враховані відступи сторінки та списку -->
+            <!-- Ширина зображення враховує поля контейнера, проміжки сітки та відступи картки. -->
             <picture class="course-card__picture">
-              <source type="image/webp" srcset="assets/img/course-preview-340.webp 340w, assets/img/course-preview-680.webp 680w, assets/img/course-preview-1360.webp 1360w" sizes="(min-width: 736px) 680px, calc(100vw - 56px)">
-              <img class="course-card__img" src="assets/img/course-preview-680.jpg" srcset="assets/img/course-preview-340.jpg 340w, assets/img/course-preview-680.jpg 680w, assets/img/course-preview-1360.jpg 1360w" sizes="(min-width: 736px) 680px, calc(100vw - 56px)" width="680" height="360" alt="" loading="lazy">
+              <source type="image/webp" srcset="assets/img/course-preview-340.webp 340w, assets/img/course-preview-680.webp 680w, assets/img/course-preview-1360.webp 1360w" sizes="(min-width: 1280px) 344px, (min-width: 768px) calc(50vw - 76px), (min-width: 360px) calc(100vw - 72px), calc(100vw - 64px)">
+              <img class="course-card__img" src="assets/img/course-preview-680.jpg" srcset="assets/img/course-preview-340.jpg 340w, assets/img/course-preview-680.jpg 680w, assets/img/course-preview-1360.jpg 1360w" sizes="(min-width: 1280px) 344px, (min-width: 768px) calc(50vw - 76px), (min-width: 360px) calc(100vw - 72px), calc(100vw - 64px)" width="680" height="360" alt="" loading="lazy">
             </picture>
             <!-- Назва, автор, рейтинг і посилання на сторінку курсу -->
             <div class="course-card__body">

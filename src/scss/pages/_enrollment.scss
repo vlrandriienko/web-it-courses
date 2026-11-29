@@ -1,0 +1,61 @@
+@use '../abstracts' as a;
+
+.enrollment-section {
+  @include a.flex(column, flex-start, stretch, var(--section-gap));
+
+  &__header {
+    @include a.flex(column, flex-start, stretch, a.$space-3);
+  }
+
+  &__description {
+    color: var(--color-muted);
+  }
+
+  &__layout {
+    @include a.grid(1, a.$space-8);
+
+    align-items: start;
+
+    @include a.media-up(md) {
+      grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
+    }
+
+    @include a.media-up(lg) {
+      grid-template-columns: minmax(0, 650px) minmax(0, 400px);
+      gap: a.rem(100px);
+    }
+  }
+}
+
+.form-container,
+.selected-course-card {
+  @include a.panel(var(--panel-padding));
+  @include a.flex(column, flex-start, stretch, a.$space-6);
+}
+
+.enrollment-form__note,
+.selected-course-card__author {
+  color: var(--color-muted);
+}
+
+.form-container__status:empty {
+  position: absolute;
+}
+
+.selected-course-card {
+  gap: a.$space-3;
+
+  &__badge {
+    @include a.text-style(14px, 20px, 600);
+
+    color: var(--color-accent);
+  }
+
+  &__title {
+    @include a.text-style(24px, 29px, 600);
+
+    @include a.media-up(md) {
+      @include a.text-style(22px, 26px, 600);
+    }
+  }
+}

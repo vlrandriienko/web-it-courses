@@ -1,0 +1,15 @@
+@use '../abstracts' as a;
+
+.course-meta {
+  @include a.flex(row, flex-start, center, a.$space-2 a.$space-4);
+  @include a.text-style(14px, 20px);
+
+  flex-wrap: wrap;
+  color: var(--color-muted);
+
+  &__item {
+    padding: a.$space-1 a.$space-2;
+    border: 1px solid var(--color-border);
+    border-radius: a.rem(a.$radius-control);
+  }
+}

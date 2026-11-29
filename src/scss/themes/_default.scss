@@ -1,0 +1,17 @@
+@use '../abstracts' as a;
+
+:root {
+  --color-surface: #{a.$surface};
+  --color-panel: #{a.$panel};
+  --color-panel-hover: #{a.tint(a.$panel, 8%)};
+  --color-border: #{a.tint(a.$panel, 36%)};
+  --color-text: #{a.$text};
+  --color-muted: #{a.$muted};
+  --color-accent: #{a.$accent};
+  --color-accent-hover: #{a.$accent-hover};
+  --color-on-accent: var(--color-surface);
+  --color-error: #{a.$error};
+  --color-focus: #{a.$focus};
+
+  color-scheme: dark;
+}

@@ -1,0 +1,30 @@
+@use '../abstracts' as a;
+
+.button {
+  @include a.flex(row, center, center);
+
+  width: fit-content;
+  max-width: 100%;
+  min-height: a.rem(a.$button-height);
+  padding: a.$space-3 a.$space-5;
+  border: 0;
+  border-radius: a.rem(a.$radius-control);
+  cursor: pointer;
+  text-align: center;
+  text-decoration: none;
+
+  &--primary {
+    background: var(--color-accent);
+    color: var(--color-on-accent);
+
+    &:enabled:hover,
+    &:any-link:hover {
+      background: var(--color-accent-hover);
+    }
+  }
+
+  &:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+  }
+}

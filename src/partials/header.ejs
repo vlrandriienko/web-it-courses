@@ -1,17 +1,20 @@
+<%
+  const navigation = (className, indent) =>
+    include('navigation', { className, active }).trimEnd().replaceAll('\n', '\n' + indent);
+-%>
   <!-- Спільна шапка сайту: логотип і навігація; запис доступний зі сторінки курсу -->
   <header class="header">
     <a class="header__logo" href="index.html" aria-label="Codeva Home Page" data-i18n-aria-label="header.accessibleCodevaHomePage">
       <span class="header__logo-text">Codeva</span>
     </a>
 
-    <nav class="nav" aria-label="Main Navigation" data-i18n-aria-label="header.accessibleMainNavigation">
-      <ul class="nav__list">
-        <li class="nav__item">
-          <a class="nav__link<%= active === 'home' ? ' nav__link--active' : '' %>" href="index.html"<%- active === 'home' ? ' aria-current="page"' : '' %> data-i18n="nav.home">Home</a>
-        </li>
-        <li class="nav__item">
-          <a class="nav__link<%= active === 'courses' ? ' nav__link--active' : '' %>" href="list.html"<%- active === 'courses' ? ' aria-current="page"' : '' %> data-i18n="nav.courses">Courses</a>
-        </li>
-      </ul>
-    </nav>
+    <%- navigation('nav nav--desktop', '    ') %>
+
+    <details class="nav nav--mobile">
+      <summary class="nav__toggle">
+        <span aria-hidden="true">&#9776;</span>
+        <span class="visually-hidden" data-i18n="header.menu">Menu</span>
+      </summary>
+      <%- navigation('nav__menu', '      ') %>
+    </details>
   </header>

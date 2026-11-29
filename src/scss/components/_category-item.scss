@@ -1,0 +1,29 @@
+@use '../abstracts' as a;
+
+.category-item {
+  height: 100%;
+
+  &__title {
+    height: 100%;
+  }
+
+  &__link {
+    @include a.flex(row, center, center);
+
+    min-height: a.rem(80px);
+    height: 100%;
+    padding: a.$space-2;
+    border-radius: a.rem(a.$radius-tile);
+    background: var(--color-panel);
+    text-align: center;
+    text-decoration: none;
+
+    &:hover {
+      background: var(--color-panel-hover);
+    }
+
+    @include a.media-up(lg) {
+      min-height: a.rem(100px);
+    }
+  }
+}

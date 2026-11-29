@@ -1,0 +1,79 @@
+@use '../abstracts' as a;
+
+.nav {
+  &--desktop {
+    display: none;
+  }
+
+  &__toggle {
+    @include a.flex(row, center, center);
+    @include a.text-style(24px, 29px, 600);
+
+    min-width: a.rem(a.$control-height);
+    min-height: a.rem(a.$control-height);
+    border-radius: a.rem(a.$radius-control);
+    cursor: pointer;
+    list-style: none;
+
+    &::-webkit-details-marker {
+      display: none;
+    }
+  }
+
+  &__list {
+    @include a.flex(column, flex-start, stretch, a.$space-1);
+
+    position: absolute;
+    inset-block-start: 100%;
+    inset-inline-end: var(--page-gutter);
+    min-width: a.rem(160px);
+    padding: a.$space-2;
+    border: 1px solid var(--color-border);
+    border-radius: a.rem(a.$radius-control);
+    background: var(--color-panel);
+  }
+
+  &__link {
+    @include a.flex(row, flex-start, center);
+
+    min-height: a.rem(a.$control-height);
+    padding-inline: a.$space-3;
+    border-radius: a.rem(a.$radius-control);
+    color: var(--color-muted);
+    text-decoration: none;
+
+    &:where(:hover) {
+      background: var(--color-panel-hover);
+      color: var(--color-text);
+    }
+
+    &--active {
+      background: var(--color-accent);
+      color: var(--color-on-accent);
+
+      &:hover {
+        background: var(--color-accent-hover);
+      }
+    }
+  }
+
+  @include a.media-up(md) {
+    &--desktop {
+      display: block;
+    }
+
+    &--mobile {
+      display: none;
+    }
+
+    &__list {
+      position: static;
+      flex-direction: row;
+      gap: a.$space-3;
+      min-width: 0;
+      padding: 0;
+      border: 0;
+      background: transparent;
+    }
+  }
+}
