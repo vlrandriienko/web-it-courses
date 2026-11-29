@@ -1,15 +1,22 @@
 @use '../abstracts' as a;
 
-.course-list,
-.course-grid {
-  @include a.grid;
-
-  @include a.media-up(md) {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+@media screen {
+  .course-list,
+  .course-grid {
+    @include a.row;
   }
 
-  @include a.media-up(lg) {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+  .course-list__item,
+  .course-grid__item {
+    @include a.col(12);
+
+    @include a.media-up(md) {
+      @include a.col(6);
+    }
+
+    @include a.media-up(lg) {
+      @include a.col(4);
+    }
   }
 }
 

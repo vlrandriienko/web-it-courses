@@ -15,24 +15,11 @@
   }
 }
 
-@mixin container($max: v.$content-width) {
-  width: 100%;
-  max-width: calc($max + 2 * v.$gutter-lg);
-  margin-inline: auto;
-  padding-inline: var(--page-gutter);
-}
-
 @mixin flex($direction: row, $justify: flex-start, $align: stretch, $gap: 0) {
   display: flex;
   flex-direction: $direction;
   justify-content: $justify;
   align-items: $align;
-  gap: $gap;
-}
-
-@mixin grid($columns: 1, $gap: v.$space-6) {
-  display: grid;
-  grid-template-columns: repeat($columns, minmax(0, 1fr));
   gap: $gap;
 }
 
