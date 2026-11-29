@@ -18,18 +18,18 @@
     border-radius: a.rem(a.$radius-control);
     background: var(--color-panel);
     cursor: pointer;
+  }
 
-    &:hover {
-      background: var(--color-panel-hover);
-    }
+  &__btn:hover {
+    background: var(--color-panel-hover);
+  }
 
-    &--active {
-      background: var(--color-accent);
-      color: var(--color-on-accent);
+  &__btn--active {
+    background: var(--color-accent);
+    color: var(--color-on-accent);
+  }
 
-      &:hover {
-        background: var(--color-accent-hover);
-      }
-    }
+  &__btn--active:hover {
+    background: var(--color-accent-hover);
   }
 }

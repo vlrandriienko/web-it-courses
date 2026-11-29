@@ -34,12 +34,12 @@
 
     min-height: a.rem(a.$control-height);
     text-decoration: none;
+  }
 
-    &:hover,
-    &[aria-current='page'] {
-      color: var(--color-text);
-      text-decoration: underline;
-    }
+  &__link:hover,
+  &__link[aria-current='page'] {
+    color: var(--color-text);
+    text-decoration: underline;
   }
 
   &__bottom {

@@ -25,11 +25,11 @@
   &--primary {
     background: var(--color-accent);
     color: var(--color-on-accent);
+  }
 
-    &:enabled:hover,
-    &:any-link:hover {
-      background: var(--color-accent-hover);
-    }
+  &--primary:enabled:hover,
+  &--primary:any-link:hover {
+    background: var(--color-accent-hover);
   }
 
   &:disabled {

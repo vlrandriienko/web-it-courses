@@ -17,12 +17,14 @@
     background: var(--color-panel);
     text-align: center;
     text-decoration: none;
+  }
 
-    &:hover {
-      background: var(--color-panel-hover);
-    }
+  &__link:hover {
+    background: var(--color-panel-hover);
+  }
 
-    @include a.media-up(lg) {
+  @include a.media-up(lg) {
+    &__link {
       min-height: a.rem(100px);
     }
   }

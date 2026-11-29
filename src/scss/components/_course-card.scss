@@ -48,17 +48,17 @@
 
   &__link {
     text-decoration: none;
+  }
 
-    // Розширюємо область кліку посилання на всю картку.
-    &::after {
-      position: absolute;
-      inset: 0;
-      content: '';
-    }
+  // Розширюємо область кліку посилання на всю картку.
+  &__link::after {
+    position: absolute;
+    inset: 0;
+    content: '';
+  }
 
-    &:hover {
-      text-decoration: underline;
-    }
+  &__link:hover {
+    text-decoration: underline;
   }
 
   &__author,

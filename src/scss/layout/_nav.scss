@@ -14,10 +14,10 @@
     border-radius: a.rem(a.$radius-control);
     cursor: pointer;
     list-style: none;
+  }
 
-    &::-webkit-details-marker {
-      display: none;
-    }
+  &__toggle::-webkit-details-marker {
+    display: none;
   }
 
   &__list {
@@ -41,20 +41,20 @@
     border-radius: a.rem(a.$radius-control);
     color: var(--color-muted);
     text-decoration: none;
+  }
 
-    &:where(:hover) {
-      background: var(--color-panel-hover);
-      color: var(--color-text);
-    }
+  &__link:where(:hover) {
+    background: var(--color-panel-hover);
+    color: var(--color-text);
+  }
 
-    &--active {
-      background: var(--color-accent);
-      color: var(--color-on-accent);
+  &__link--active {
+    background: var(--color-accent);
+    color: var(--color-on-accent);
+  }
 
-      &:hover {
-        background: var(--color-accent-hover);
-      }
-    }
+  &__link--active:hover {
+    background: var(--color-accent-hover);
   }
 
   @include a.media-up(md) {
