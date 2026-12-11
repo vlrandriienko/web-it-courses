@@ -90,6 +90,7 @@ export class ItemService {
         total,
         page,
         limit,
+        warning: 'The course API is unavailable. Showing the local catalog instead.',
       };
     }
   }
@@ -103,7 +104,7 @@ export class ItemService {
     } catch {
       const course = buildLocalCatalog().find((c) => String(c.id) === String(id));
       if (!course) throw new Error('Course not found');
-      return course;
+      return { ...course, isFallback: true };
     }
   }
 
@@ -114,17 +115,11 @@ export class ItemService {
   }
 
   async createEnrollment(payload) {
-    try {
-      const response = await this.client.post('/enrollments', {
-        ...payload,
-        createdAt: new Date().toISOString(),
-      });
-      this.cache.clear();
-      return response.data;
-    } catch {
-      this.cache.clear();
-      // Імітація збереження на GitHub Pages, якщо локальний API недоступний
-      return { id: Date.now(), ...payload, createdAt: new Date().toISOString() };
-    }
+    const response = await this.client.post('/enrollments', {
+      ...payload,
+      createdAt: new Date().toISOString(),
+    });
+    this.cache.clear();
+    return response.data;
   }
 }

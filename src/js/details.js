@@ -109,6 +109,13 @@ async function init() {
 
   try {
     const course = await service.getById(id);
+    if (course.isFallback && detailsContainer) {
+      const notice = document.createElement('p');
+      notice.className = 'form-status form-status--error';
+      notice.setAttribute('role', 'status');
+      notice.textContent = 'The course API is unavailable. Showing saved course information.';
+      detailsContainer.prepend(notice);
+    }
     populateCourse(course);
   } catch (error) {
     renderNotFound(error.message);

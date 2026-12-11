@@ -430,7 +430,7 @@
       "rating": 4.6,
       "durationWeeks": 7,
       "price": 204,
-      "likes": 84,
+      "likes": 85,
       "publishedAt": "2026-02-22",
       "description": "Cover Node.js architecture, database modeling, authentication, and API security best practices.",
       "outcomes": [
@@ -530,7 +530,7 @@
       "rating": 4.6,
       "durationWeeks": 12,
       "price": 179,
-      "likes": 98,
+      "likes": 99,
       "publishedAt": "2026-02-27",
       "description": "Hands-on introduction to data manipulation, statistical analysis, and machine learning workflows.",
       "outcomes": [

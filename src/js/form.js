@@ -35,6 +35,9 @@ async function initFormPage() {
   try {
     const course = await service.getById(courseId);
     updateSummaryCard(course);
+    if (course.isFallback && statusBox) {
+      statusBox.textContent = 'The course API is unavailable. Showing saved course information; enrollment still requires the API.';
+    }
     if (submitButton) submitButton.disabled = false;
   } catch (error) {
     if (statusBox) {

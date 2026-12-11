@@ -157,12 +157,20 @@ async function load() {
   const requestId = ++listRequestId;
   showCatalogView();
   if (!gridEl) return;
+  if (statusBox) {
+    statusBox.textContent = '';
+    statusBox.classList.remove('form-status--error');
+  }
   listView.renderLoading(state.limit);
   try {
     const result = await service.getList(state);
     if (requestId !== listRequestId) return;
     listView.render(result.items);
     paginator.render(result);
+    if (statusBox && result.warning) {
+      statusBox.textContent = result.warning;
+      statusBox.classList.add('form-status--error');
+    }
   } catch (error) {
     if (requestId !== listRequestId) return;
     listView.renderError(error.message);
@@ -195,8 +203,12 @@ async function mountItemDetails(id) {
     const outcomesHtml = (course.outcomes ?? [])
       .map((item) => `<li class="outcomes-list__item">&#10003; ${escapeHtml(item)}</li>`)
       .join('');
+    const fallbackNotice = course.isFallback
+      ? '<p class="form-status form-status--error" role="status">The course API is unavailable. Showing saved course information.</p>'
+      : '';
 
     showHashView(`
+      ${fallbackNotice}
       <div class="course-hero">
         <div class="course-hero__main">
           <a class="course-hero__back" href="${listHash(state)}">&larr; Back to courses</a>
