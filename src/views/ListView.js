@@ -13,7 +13,28 @@ export class ListView {
     this.onClearFilters = onClearFilters;
   }
 
+  renderLoading(count = 6) {
+    this.root.setAttribute('aria-busy', 'true');
+    this.root.innerHTML = Array.from({ length: count })
+      .map(
+        () => `
+        <li class="course-grid__item">
+          <article class="course-card course-card--skeleton" aria-hidden="true">
+            <div class="course-card__skeleton-img"></div>
+            <div class="course-card__body">
+              <div class="course-card__skeleton-line course-card__skeleton-line--short"></div>
+              <div class="course-card__skeleton-line"></div>
+              <div class="course-card__skeleton-line course-card__skeleton-line--medium"></div>
+            </div>
+          </article>
+        </li>
+      `,
+      )
+      .join('');
+  }
+
   renderError(message) {
+    this.root.setAttribute('aria-busy', 'false');
     this.root.innerHTML = `
       <li class="course-grid__state" role="alert">
         <p>${message}</p>
@@ -26,6 +47,7 @@ export class ListView {
   }
 
   renderEmpty() {
+    this.root.setAttribute('aria-busy', 'false');
     this.root.innerHTML = `
       <li class="course-grid__state">
         <h3>No courses found</h3>
@@ -39,6 +61,7 @@ export class ListView {
   }
 
   render(items) {
+    this.root.setAttribute('aria-busy', 'false');
     if (!items.length) {
       this.renderEmpty();
       return;

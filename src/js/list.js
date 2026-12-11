@@ -77,6 +77,7 @@ const paginator = new Paginator(paginationEl, {
 
 async function load() {
   if (!gridEl) return;
+  listView.renderLoading(state.limit);
   try {
     const result = await service.getList(state);
     listView.render(result.items);

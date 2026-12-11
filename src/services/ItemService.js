@@ -1,4 +1,5 @@
 import { http } from '../api/http.js';
+import { RequestCache } from '../api/cache.js';
 import localDb from '../../db.json';
 
 function buildLocalCatalog() {
@@ -20,7 +21,19 @@ function buildLocalCatalog() {
 }
 
 export class ItemService {
-  async getList({ q = '', category = '', level = '', sort = 'rating', order = 'desc', page = 1, limit = 6 } = {}) {
+  constructor(client = http, cache = new RequestCache({ ttl: 60_000 })) {
+    this.client = client;
+    this.cache = cache;
+  }
+
+  async getList(query = {}) {
+    const {
+      q = '', category = '', level = '', sort = 'rating', order = 'desc', page = 1, limit = 6,
+    } = query;
+    const cacheKey = RequestCache.key('/courses', { q, category, level, sort, order, page, limit });
+    const cached = this.cache.get(cacheKey);
+    if (cached !== null) return cached;
+
     try {
       const params = {
         _expand: 'instructor',
@@ -33,14 +46,16 @@ export class ItemService {
       if (category) params.category = category;
       if (level) params.level = level;
 
-      const response = await http.get('/courses', { params });
+      const response = await this.client.get('/courses', { params });
       const total = Number(response.headers['x-total-count'] ?? response.data.length);
-      return {
+      const result = {
         items: response.data,
         total,
         page,
         limit,
       };
+      this.cache.set(cacheKey, result);
+      return result;
     } catch {
       // Fallback для статичного хостингу (GitHub Pages), де json-server не запущений
       let items = buildLocalCatalog();
@@ -81,7 +96,7 @@ export class ItemService {
 
   async getById(id) {
     try {
-      const response = await http.get(`/courses/${id}`, {
+      const response = await this.client.get(`/courses/${id}`, {
         params: { _expand: 'instructor', _embed: 'reviews' },
       });
       return response.data;
@@ -94,12 +109,14 @@ export class ItemService {
 
   async createEnrollment(payload) {
     try {
-      const response = await http.post('/enrollments', {
+      const response = await this.client.post('/enrollments', {
         ...payload,
         createdAt: new Date().toISOString(),
       });
+      this.cache.clear();
       return response.data;
     } catch {
+      this.cache.clear();
       // Імітація збереження на GitHub Pages, якщо локальний API недоступний
       return { id: Date.now(), ...payload, createdAt: new Date().toISOString() };
     }

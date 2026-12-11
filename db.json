@@ -1435,6 +1435,14 @@
       "courseTitle": "Frontend Development",
       "createdAt": "2026-12-11T19:07:13.866Z",
       "id": 8
+    },
+    {
+      "fullName": "Valeriia Andriienko",
+      "email": "vlr.andriienko@gmail.com",
+      "courseId": 21,
+      "courseTitle": "Python for Data Science: Part 4",
+      "createdAt": "2026-12-11T19:09:12.278Z",
+      "id": 9
     }
   ]
 }
