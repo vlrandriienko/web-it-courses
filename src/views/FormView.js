@@ -41,7 +41,7 @@ export class FormView {
       if (!raw) return;
       const draft = JSON.parse(raw);
       this.fields().forEach((el) => {
-        if (draft[el.name]) el.value = draft[el.name];
+        if (el.type !== 'hidden' && draft[el.name]) el.value = draft[el.name];
       });
     } catch {
       /* ігноруємо пошкоджені дані */
@@ -102,7 +102,9 @@ export class FormView {
     const statusBox = document.querySelector('[data-status]');
     const formData = this.values();
     const courseSelect = this.form.querySelector('[name="courseId"]');
-    const selectedTitle = courseSelect?.selectedOptions?.[0]?.textContent ?? 'Selected course';
+    const selectedTitle = courseSelect?.dataset.courseTitle
+      ?? courseSelect?.selectedOptions?.[0]?.textContent
+      ?? 'Selected course';
 
     if (submitBtn) {
       submitBtn.disabled = true;

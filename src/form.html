@@ -8,7 +8,6 @@
   <link rel="stylesheet" href="scss/main.scss">
   <title data-i18n="enrollment.title2">Enrollment | Codeva</title>
   <meta name="description" content="Complete the form below to start your learning journey with Codeva.">
-  <script type="module" src="./course-pages.js"></script>
 </head>
 <body>
   <!-- Шапка сайту зі спільного EJS-шаблону -->
@@ -105,19 +104,7 @@
                 <p class="form-group__error" id="error-email" data-error-for="email"></p>
               </div>
 
-              <div class="form-group">
-                <label class="form-group__label" for="selected-course">Selected course</label>
-                <select
-                  class="form-group__select"
-                  id="selected-course"
-                  name="courseId"
-                  required
-                  aria-describedby="error-courseId"
-                >
-                  <option value="1">Frontend Development</option>
-                </select>
-                <p class="form-group__error" id="error-courseId" data-error-for="courseId"></p>
-              </div>
+              <input type="hidden" id="selected-course" name="courseId" value="1" data-course-title="Frontend Development">
             </fieldset>
 
             <button class="button button--primary enrollment-form__submit" type="submit" data-i18n="enrollment.button">
@@ -140,6 +127,7 @@
             <dt class="visually-hidden" data-frontend-only data-i18n="enrollment.visuallyHidden4">Skill Level</dt>
             <dd class="course-meta__item" data-frontend-only data-i18n="enrollment.courseMetaItem2">Beginner</dd>
           </dl>
+          <a class="selected-course-card__change-link" href="list.html" data-i18n="enrollment.changeCourse">Change course</a>
         </aside>
       </div>
     </section>

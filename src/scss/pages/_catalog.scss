@@ -26,3 +26,57 @@
     margin-block-start: a.$space-12;
   }
 }
+
+.course-grid__state {
+  @include a.panel(var(--panel-padding));
+  @include a.flex(column, center, center, a.$space-3);
+
+  flex: 0 0 100%;
+  min-height: a.rem(180px);
+  text-align: center;
+}
+
+.course-grid__state p {
+  color: var(--color-muted);
+}
+
+.course-grid__state[role='alert'] {
+  border-inline-start: a.rem(3px) solid var(--color-error);
+}
+
+.course-grid__state[role='alert'] p {
+  color: var(--color-error);
+}
+
+.pagination {
+  @include a.flex(row, center, center, a.$space-2);
+
+  flex-wrap: wrap;
+  margin-block-start: a.$space-8;
+}
+
+.pagination__btn {
+  min-width: a.rem(a.$control-height);
+  min-height: a.rem(a.$control-height);
+  padding-inline: a.$space-3;
+  border: 0;
+  border-radius: a.rem(a.$radius-control);
+  background: var(--color-panel);
+  color: var(--color-text);
+  cursor: pointer;
+}
+
+.pagination__btn:hover:not(:disabled) {
+  background: var(--color-panel-hover);
+}
+
+.pagination__btn--active,
+.pagination__btn--active:hover {
+  background: var(--color-accent);
+  color: var(--color-on-accent);
+}
+
+.pagination__btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}

@@ -36,8 +36,40 @@
   color: var(--color-muted);
 }
 
-.form-container__status:empty {
-  position: absolute;
+.form-status {
+  padding: a.$space-3 a.$space-4;
+  border: 1px solid var(--color-border);
+  border-radius: a.rem(a.$radius-control);
+  background: var(--color-panel);
+}
+
+.form-status:empty {
+  display: none;
+}
+
+.form-status:not(:empty) {
+  margin-block-end: a.$space-4;
+}
+
+.form-status--error {
+  border-color: var(--color-error);
+  color: var(--color-error);
+}
+
+.enrollment-success {
+  @include a.panel(var(--panel-padding));
+  @include a.flex(column, center, center, a.$space-4);
+
+  min-height: a.rem(260px);
+  text-align: center;
+}
+
+.enrollment-success__title {
+  color: var(--color-accent);
+}
+
+.enrollment-success__course {
+  color: var(--color-muted);
 }
 
 .selected-course-card {
@@ -56,5 +88,14 @@
     @include a.media-up(md) {
       @include a.text-style(22px, 26px, 600);
     }
+  }
+
+  &__change-link {
+    color: var(--color-accent);
+    font-weight: 600;
+  }
+
+  &__change-link:hover {
+    color: var(--color-accent-hover);
   }
 }

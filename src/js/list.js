@@ -1,6 +1,7 @@
 import { ItemService } from '../services/ItemService.js';
 import { ListView } from '../views/ListView.js';
 import { Paginator } from '../components/Paginator.js';
+import { FilterDropdown } from '../components/FilterDropdown.js';
 
 const service = new ItemService();
 const gridEl = document.querySelector('.course-grid');
@@ -8,6 +9,9 @@ const paginationEl = document.querySelector('#pagination');
 const searchInput = document.querySelector('#search-q');
 const levelSelect = document.querySelector('#filter-level');
 const sortSelect = document.querySelector('#sort-by');
+const filterDropdowns = [levelSelect, sortSelect]
+  .filter(Boolean)
+  .map((select) => new FilterDropdown(select));
 const categoryButtons = document.querySelectorAll('[data-category]');
 
 function readState() {
@@ -43,6 +47,7 @@ function syncControls() {
   if (searchInput) searchInput.value = state.q;
   if (levelSelect) levelSelect.value = state.level;
   if (sortSelect) sortSelect.value = `${state.sort}-${state.order}`;
+  filterDropdowns.forEach((dropdown) => dropdown.sync());
 
   categoryButtons.forEach((btn) => {
     const isActive = btn.dataset.category === state.category;

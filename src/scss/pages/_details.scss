@@ -11,6 +11,18 @@
     @include a.flex(column, flex-start, flex-start, a.$space-4);
   }
 
+  &__back {
+    @include a.text-style(14px, 20px, 600);
+
+    color: var(--color-muted);
+    text-decoration: none;
+  }
+
+  &__back:hover {
+    color: var(--color-accent);
+    text-decoration: underline;
+  }
+
   &__category {
     @include a.text-style(14px, 20px, 600);
 
@@ -53,6 +65,12 @@
   &__text {
     color: var(--color-muted);
   }
+}
+
+.course-section[role='alert'] {
+  @include a.panel(var(--panel-padding));
+
+  border-inline-start: a.rem(3px) solid var(--color-error);
 }
 
 .outcomes-list {

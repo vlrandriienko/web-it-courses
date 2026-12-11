@@ -20,13 +20,16 @@
     font-weight: 600;
   }
 
-  &__input {
+  &__input,
+  &__select {
     width: 100%;
     min-height: a.rem(a.$input-height);
     padding: a.$space-3;
     border: 1px solid var(--color-border);
     border-radius: a.rem(a.$radius-control);
     background: var(--color-surface);
+    color: var(--color-text);
+    font: inherit;
   }
 
   &__input::placeholder {
@@ -34,7 +37,25 @@
     opacity: 1;
   }
 
+  &__select {
+    cursor: pointer;
+  }
+
   &__input:user-invalid {
     border-color: var(--color-error);
+  }
+
+  &__input--error {
+    border-color: var(--color-error);
+  }
+
+  &__error {
+    @include a.text-style(14px, 20px);
+
+    color: var(--color-error);
+  }
+
+  &__error:empty {
+    display: none;
   }
 }

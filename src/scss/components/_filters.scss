@@ -1,6 +1,10 @@
 @use '../abstracts' as a;
 
 .filters {
+  @include a.flex(column, flex-start, stretch, a.$space-4);
+
+  width: 100%;
+
   &__list {
     @include a.flex(row, flex-start, center, a.$space-2);
 
@@ -9,6 +13,158 @@
     @include a.media-up(md) {
       gap: a.$space-3;
     }
+  }
+
+  &__controls {
+    @include a.flex(column, flex-start, stretch, a.$space-3);
+
+    width: 100%;
+
+    @include a.media-up(md) {
+      flex-direction: row;
+      align-items: center;
+    }
+  }
+
+  &__search,
+  &__select {
+    min-width: 0;
+    min-height: a.rem(a.$control-height);
+    padding: a.$space-3 a.$space-4;
+    border: 1px solid var(--color-border);
+    border-radius: a.rem(a.$radius-control);
+    background: var(--color-surface);
+    color: var(--color-text);
+    font: inherit;
+  }
+
+  &__search {
+    flex: 1 1 auto;
+    width: 100%;
+    padding-inline-start: a.rem(40px);
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' viewBox='0 0 24 24' fill='none' stroke='%23a1a1b0' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='m20 20-4-4'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: left a.$space-4 center;
+    background-size: a.rem(20px);
+  }
+
+  &__search::placeholder {
+    color: var(--color-muted);
+    opacity: 1;
+  }
+
+  &__select {
+    flex: 1 1 a.rem(160px);
+    cursor: pointer;
+  }
+
+  &__search:focus-visible,
+  &__select:focus-visible {
+    outline-color: var(--color-accent);
+  }
+
+  &__select option:checked {
+    background: var(--color-accent);
+    color: var(--color-on-accent);
+  }
+
+  &__select option:hover,
+  &__select option:focus {
+    background: color-mix(in srgb, var(--color-accent) 72%, var(--color-surface)) !important;
+    color: var(--color-text) !important;
+  }
+
+  &__select[hidden] {
+    display: none;
+  }
+
+  &__dropdown {
+    position: relative;
+    flex: 0 0 auto;
+    width: 100%;
+    min-width: 0;
+
+    @include a.media-up(md) {
+      width: a.rem(175px);
+    }
+  }
+
+  &__dropdown--open {
+    z-index: 1;
+  }
+
+  &__dropdown-trigger {
+    position: relative;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    width: 100%;
+    min-height: a.rem(a.$control-height);
+    padding: a.$space-3 a.rem(36px) a.$space-3 a.$space-4;
+    border: 1px solid var(--color-border);
+    border-radius: a.rem(a.$radius-control);
+    background: var(--color-surface);
+    color: var(--color-text);
+    cursor: pointer;
+    font: inherit;
+    text-align: left;
+  }
+
+  &__dropdown-trigger:focus-visible {
+    outline-color: var(--color-accent);
+  }
+
+  &__dropdown-trigger::after {
+    position: absolute;
+    inset-inline-end: a.$space-4;
+    top: 50%;
+    width: a.rem(8px);
+    height: a.rem(8px);
+    border-right: 2px solid currentcolor;
+    border-bottom: 2px solid currentcolor;
+    content: '';
+    transform: translateY(-75%) rotate(45deg);
+  }
+
+  &__dropdown-trigger[aria-expanded='true']::after {
+    transform: translateY(-25%) rotate(225deg);
+  }
+
+  &__dropdown-options {
+    position: absolute;
+    inset-inline: 0;
+    top: calc(100% + #{a.rem(a.$space-1)});
+    z-index: 1;
+    max-height: a.rem(240px);
+    overflow-y: auto;
+    padding: a.$space-1;
+    border: 1px solid var(--color-border);
+    border-radius: a.rem(a.$radius-control);
+    background: var(--color-panel);
+    box-shadow: 0 a.rem(8px) a.rem(20px) rgb(0 0 0 / 35%);
+  }
+
+  &__dropdown-options[hidden] {
+    display: none;
+  }
+
+  &__dropdown-option {
+    min-height: a.rem(a.$control-height);
+    padding: a.$space-2 a.$space-3;
+    border-radius: a.rem(a.$radius-control);
+    cursor: pointer;
+  }
+
+  &__dropdown-option[aria-selected='true'] {
+    background: var(--color-accent);
+    color: var(--color-on-accent);
+  }
+
+  &__dropdown-option:hover,
+  &__dropdown-option:focus-visible {
+    outline: none;
+    background: color-mix(in srgb, var(--color-accent) 72%, var(--color-surface));
+    color: var(--color-text);
   }
 
   &__btn {

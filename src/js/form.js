@@ -3,15 +3,16 @@ import { FormView } from '../views/FormView.js';
 
 const service = new ItemService();
 const formEl = document.querySelector('.enrollment-form');
-const courseSelect = document.querySelector('#selected-course');
+const courseIdField = document.querySelector('#selected-course');
 const summaryTitle = document.querySelector('.selected-course-card__title');
 const summaryAuthor = document.querySelector('.selected-course-card__author');
 const summaryMeta = document.querySelectorAll('.selected-course-card .course-meta__item');
 
-let coursesMap = new Map();
-
 function updateSummaryCard(course) {
-  if (!course) return;
+  if (courseIdField) {
+    courseIdField.value = String(course.id);
+    courseIdField.dataset.courseTitle = course.title;
+  }
   if (summaryTitle) summaryTitle.textContent = course.title;
   if (summaryAuthor) summaryAuthor.textContent = `by ${course.instructor?.name ?? 'Codeva Instructor'}`;
   if (summaryMeta[0]) summaryMeta[0].innerHTML = `&#9733; ${course.rating}`;
@@ -23,32 +24,23 @@ function updateSummaryCard(course) {
 
 async function initFormPage() {
   const params = new URLSearchParams(window.location.search);
-  const queryCourseId = params.get('courseId');
+  const courseId = params.get('courseId') || courseIdField?.value || '1';
+  const submitButton = formEl?.querySelector('[type="submit"]');
+  const statusBox = document.querySelector('[data-status]');
 
-  try {
-    const { items } = await service.getList({ limit: 50, sort: 'id', order: 'asc' });
-    coursesMap = new Map(items.map((c) => [String(c.id), c]));
-
-    if (courseSelect && items.length) {
-      courseSelect.innerHTML = items
-        .map((c) => `<option value="${c.id}">${c.title}</option>`)
-        .join('');
-    }
-  } catch {
-    /* Якщо сервер вимкнений, залишається базовий варіант зі сторінки */
-  }
-
+  if (courseIdField) courseIdField.value = courseId;
+  if (submitButton) submitButton.disabled = true;
   new FormView(formEl, { service });
 
-  if (courseSelect && queryCourseId && coursesMap.has(queryCourseId)) {
-    courseSelect.value = queryCourseId;
-  }
-
-  if (courseSelect) {
-    updateSummaryCard(coursesMap.get(courseSelect.value));
-    courseSelect.addEventListener('change', (event) => {
-      updateSummaryCard(coursesMap.get(event.target.value));
-    });
+  try {
+    const course = await service.getById(courseId);
+    updateSummaryCard(course);
+    if (submitButton) submitButton.disabled = false;
+  } catch (error) {
+    if (statusBox) {
+      statusBox.textContent = error.message || 'Unable to load course details. Please try again.';
+      statusBox.classList.add('form-status--error');
+    }
   }
 }
 
