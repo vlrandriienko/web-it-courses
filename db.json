@@ -210,7 +210,7 @@
       "rating": 4.5,
       "durationWeeks": 6,
       "price": 229,
-      "likes": 50,
+      "likes": 51,
       "publishedAt": "2026-01-11",
       "description": "Build a solid foundation in JavaScript by creating interactive browser applications from scratch.",
       "outcomes": [
@@ -430,7 +430,7 @@
       "rating": 4.6,
       "durationWeeks": 7,
       "price": 204,
-      "likes": 83,
+      "likes": 84,
       "publishedAt": "2026-02-22",
       "description": "Cover Node.js architecture, database modeling, authentication, and API security best practices.",
       "outcomes": [

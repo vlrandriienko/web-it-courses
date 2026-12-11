@@ -21,7 +21,46 @@ const categoryButtons = document.querySelectorAll('[data-category]');
 let router;
 let listRequestId = 0;
 let itemRequestId = 0;
-const likedCourseIds = new Set();
+const LIKED_COURSES_STORAGE_KEY = 'codeva:liked';
+
+function showLikeStorageError(message) {
+  if (!statusBox) return;
+  statusBox.textContent = message;
+  statusBox.classList.add('form-status--error');
+}
+
+function readLikedCourseIds() {
+  try {
+    const savedIds = JSON.parse(window.localStorage.getItem(LIKED_COURSES_STORAGE_KEY) ?? '[]');
+    if (!Array.isArray(savedIds)) {
+      throw new TypeError('Saved liked courses must be an array.');
+    }
+    if (savedIds.some((id) => typeof id !== 'string' && typeof id !== 'number')) {
+      throw new TypeError('Saved liked courses contain an invalid course ID.');
+    }
+    return new Set(savedIds.map(String));
+  } catch (error) {
+    console.error('Unable to read liked courses from localStorage.', error);
+    showLikeStorageError('Could not load saved likes from this browser.');
+    return new Set();
+  }
+}
+
+const likedCourseIds = readLikedCourseIds();
+
+function persistLikedCourseIds() {
+  try {
+    window.localStorage.setItem(
+      LIKED_COURSES_STORAGE_KEY,
+      JSON.stringify([...likedCourseIds]),
+    );
+    return true;
+  } catch (error) {
+    console.error('Unable to save liked courses to localStorage.', error);
+    showLikeStorageError('Your like was saved, but could not be remembered in this browser.');
+    return false;
+  }
+}
 
 function readState() {
   const rawHash = window.location.hash.slice(1);
@@ -301,6 +340,7 @@ gridEl?.addEventListener('click', async (event) => {
       throw new Error('The server returned an invalid like count.');
     }
     button.dataset.likes = String(confirmedLikes);
+    persistLikedCourseIds();
   } catch {
     if (wasLiked) {
       likedCourseIds.add(String(id));
