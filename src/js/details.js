@@ -1,5 +1,6 @@
 import { ItemService } from '../services/ItemService.js';
 import { instructorImages } from '../data/instructorImages.js';
+import { renderStars } from '../utils/renderStars.js';
 const courseIdsBySlug = {
   frontend: '1',
   uiux: '2',
@@ -20,11 +21,6 @@ function renderNotFound(message = 'Course not found') {
       <a class="button button--primary" href="list.html">Browse courses</a>
     </section>
   `;
-}
-
-function renderStars(rating) {
-  const full = Math.round(Number(rating) || 5);
-  return '&#9733;'.repeat(full) + '&#9734;'.repeat(Math.max(0, 5 - full));
 }
 
 function populateCourse(course) {

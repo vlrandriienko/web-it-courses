@@ -4,6 +4,7 @@ import { Paginator } from '../components/Paginator.js';
 import { FilterDropdown } from '../components/FilterDropdown.js';
 import { HashRouter } from '../router/HashRouter.js';
 import { instructorImages } from '../data/instructorImages.js';
+import { renderStars } from '../utils/renderStars.js';
 
 const service = new ItemService();
 const introSection = document.querySelector('.courses-intro');
@@ -230,6 +231,30 @@ async function mountItemDetails(id) {
         </section>
       `
       : '';
+    const reviewsHtml = (course.reviews ?? [])
+      .map((review) => {
+        const rating = escapeHtml(review.rating);
+        return `
+          <li class="reviews-grid__item">
+            <blockquote class="review-card">
+              <p class="review-card__rating">
+                <span role="img" aria-label="${rating} out of 5 stars">${renderStars(review.rating)}</span>
+              </p>
+              <p class="review-card__text">&ldquo;${escapeHtml(review.text)}&rdquo;</p>
+              <footer class="review-card__author">&mdash; ${escapeHtml(review.author)}</footer>
+            </blockquote>
+          </li>
+        `;
+      })
+      .join('');
+    const reviewsSectionHtml = reviewsHtml
+      ? `
+        <section class="course-section" aria-labelledby="item-reviews-title">
+          <h2 class="course-section__title" id="item-reviews-title">Student reviews</h2>
+          <ul class="reviews-grid">${reviewsHtml}</ul>
+        </section>
+      `
+      : '';
     const fallbackNotice = course.isFallback
       ? '<p class="form-status form-status--error" role="status">The course API is unavailable. Showing saved course information.</p>'
       : '';
@@ -266,6 +291,7 @@ async function mountItemDetails(id) {
         </section>
       ` : ''}
       ${instructorHtml}
+      ${reviewsSectionHtml}
     `);
   } catch (error) {
     if (requestId !== itemRequestId) return;
