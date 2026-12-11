@@ -130,7 +130,6 @@ export class FormView {
         statusBox.textContent = error.message || 'Something went wrong. Please try again.';
         statusBox.classList.add('form-status--error');
       }
-    } finally {
       if (submitBtn) {
         submitBtn.disabled = false;
         submitBtn.textContent = 'Complete enrollment';
