@@ -3,6 +3,7 @@ import { ListView } from '../views/ListView.js';
 import { Paginator } from '../components/Paginator.js';
 import { FilterDropdown } from '../components/FilterDropdown.js';
 import { HashRouter } from '../router/HashRouter.js';
+import { instructorImages } from '../data/instructorImages.js';
 
 const service = new ItemService();
 const introSection = document.querySelector('.courses-intro');
@@ -200,9 +201,35 @@ async function mountItemDetails(id) {
     const level = String(course.level ?? '');
     const levelLabel = escapeHtml(level ? `${level[0].toUpperCase()}${level.slice(1)}` : '');
     const instructorName = escapeHtml(course.instructor?.name ?? 'Codeva Instructor');
+    const instructorRole = course.instructor?.role
+      ? `<p class="instructor-card__role">${escapeHtml(course.instructor.role)}</p>`
+      : '';
+    const instructorBio = course.instructor?.bio
+      ? `<p class="instructor-card__bio">${escapeHtml(course.instructor.bio)}</p>`
+      : '';
+    const instructorImage = instructorImages[course.instructor?.id ?? course.instructorId];
     const outcomesHtml = (course.outcomes ?? [])
       .map((item) => `<li class="outcomes-list__item">&#10003; ${escapeHtml(item)}</li>`)
       .join('');
+    const instructorHtml = course.instructor?.name
+      ? `
+        <section class="course-section" aria-labelledby="item-instructor-title">
+          <h2 class="course-section__title" id="item-instructor-title">Instructor</h2>
+          <article class="instructor-card course-section__instructor">
+            ${instructorImage ? `
+              <picture class="instructor-card__picture">
+                <img class="instructor-card__avatar" src="${instructorImage}" width="80" height="80" alt="" loading="lazy">
+              </picture>
+            ` : ''}
+            <div class="instructor-card__info">
+              <h3 class="instructor-card__name">${instructorName}</h3>
+              ${instructorRole}
+              ${instructorBio}
+            </div>
+          </article>
+        </section>
+      `
+      : '';
     const fallbackNotice = course.isFallback
       ? '<p class="form-status form-status--error" role="status">The course API is unavailable. Showing saved course information.</p>'
       : '';
@@ -238,6 +265,7 @@ async function mountItemDetails(id) {
           <ul class="outcomes-list">${outcomesHtml}</ul>
         </section>
       ` : ''}
+      ${instructorHtml}
     `);
   } catch (error) {
     if (requestId !== itemRequestId) return;
