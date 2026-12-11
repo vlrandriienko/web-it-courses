@@ -44,8 +44,12 @@ export class ListView {
     return `
       <li class="course-grid__item">
         <article class="course-card" data-id="${item.id}">
+          <picture class="course-card__picture">
+            <source type="image/webp" srcset="assets/img/course-preview-340.webp 340w, assets/img/course-preview-680.webp 680w, assets/img/course-preview-1360.webp 1360w" sizes="(min-width: 1280px) 344px, (min-width: 768px) calc(50vw - 76px), (min-width: 360px) calc(100vw - 72px), calc(100vw - 64px)">
+            <img class="course-card__img" src="assets/img/course-preview-680.jpg" srcset="assets/img/course-preview-340.jpg 340w, assets/img/course-preview-680.jpg 680w, assets/img/course-preview-1360.jpg 1360w" sizes="(min-width: 1280px) 344px, (min-width: 768px) calc(50vw - 76px), (min-width: 360px) calc(100vw - 72px), calc(100vw - 64px)" width="680" height="360" alt="" loading="lazy">
+          </picture>
           <div class="course-card__body">
-            <span class="course-card__category">${item.category}</span>
+            <span class="course-card__category">${item.category.toUpperCase()}</span>
             <h3 class="course-card__title">
               <a class="course-card__link" href="details.html?id=${item.id}">${item.title}</a>
             </h3>
