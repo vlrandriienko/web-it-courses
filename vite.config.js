@@ -34,6 +34,11 @@ function renderEjsPages() {
 export default defineConfig({
   root,
   base: './',
+  server: {
+    watch: {
+      ignored: ['**/db.json'],
+    },
+  },
   // EJS обробляється на сервері розробки та під час збирання готових HTML-сторінок.
   plugins: [renderEjsPages()],
   css: {

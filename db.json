@@ -1395,6 +1395,46 @@
       "courseTitle": "Python for Data Science: Part 4",
       "createdAt": "2026-12-11T18:54:51.506Z",
       "id": 3
+    },
+    {
+      "fullName": "Valeriia Andriienko",
+      "email": "vlr.andriienko@gmail.com",
+      "courseId": 21,
+      "courseTitle": "Python for Data Science: Part 4",
+      "createdAt": "2026-12-11T19:02:39.854Z",
+      "id": 4
+    },
+    {
+      "fullName": "Valeriia Andriienko",
+      "email": "vlr.andriienko@gmail.com",
+      "courseId": 21,
+      "courseTitle": "Python for Data Science: Part 4",
+      "createdAt": "2026-12-11T19:03:37.228Z",
+      "id": 5
+    },
+    {
+      "fullName": "Valeriia Andriienko",
+      "email": "vlr.andriienko@gmail.com",
+      "courseId": 21,
+      "courseTitle": "Python for Data Science: Part 4",
+      "createdAt": "2026-12-11T19:03:43.410Z",
+      "id": 6
+    },
+    {
+      "fullName": "Valeriia Andriienko",
+      "email": "vlr.andriienko@gmail.com",
+      "courseId": 21,
+      "courseTitle": "Python for Data Science: Part 4",
+      "createdAt": "2026-12-11T19:03:59.662Z",
+      "id": 7
+    },
+    {
+      "fullName": "Test St",
+      "email": "test@email.com",
+      "courseId": 1,
+      "courseTitle": "Frontend Development",
+      "createdAt": "2026-12-11T19:07:13.866Z",
+      "id": 8
     }
   ]
 }
