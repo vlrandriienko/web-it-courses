@@ -2,10 +2,18 @@ import { http } from '../api/http.js';
 import { RequestCache } from '../api/cache.js';
 import localDb from '../../db.json';
 
+const instructorsById = new Map(
+  (localDb.instructors ?? []).map((instructor) => [String(instructor.id), instructor]),
+);
+
+function withInstructor(course) {
+  const instructor = course.instructor?.name
+    ? course.instructor
+    : instructorsById.get(String(course.instructorId)) ?? null;
+  return { ...course, instructor };
+}
+
 function buildLocalCatalog() {
-  const instructorsMap = new Map(
-    (localDb.instructors ?? []).map((inst) => [String(inst.id), inst]),
-  );
   const reviewsByCourse = new Map();
   (localDb.reviews ?? []).forEach((rev) => {
     const key = String(rev.courseId);
@@ -14,8 +22,7 @@ function buildLocalCatalog() {
   });
 
   return (localDb.courses ?? []).map((course) => ({
-    ...course,
-    instructor: instructorsMap.get(String(course.instructorId)) ?? null,
+    ...withInstructor(course),
     reviews: reviewsByCourse.get(String(course.id)) ?? [],
   }));
 }
@@ -49,7 +56,7 @@ export class ItemService {
       const response = await this.client.get('/courses', { params });
       const total = Number(response.headers['x-total-count'] ?? response.data.length);
       const result = {
-        items: response.data,
+        items: response.data.map(withInstructor),
         total,
         page,
         limit,
@@ -100,7 +107,7 @@ export class ItemService {
       const response = await this.client.get(`/courses/${id}`, {
         params: { _expand: 'instructor', _embed: 'reviews' },
       });
-      return response.data;
+      return withInstructor(response.data);
     } catch {
       const course = buildLocalCatalog().find((c) => String(c.id) === String(id));
       if (!course) throw new Error('Course not found');
