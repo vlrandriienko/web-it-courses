@@ -5,6 +5,8 @@
   "scripts": {
     "render": "node scripts/render-pages.mjs",
     "dev": "vite",
+    "api": "json-server --watch db.json --port 3001 --delay 300",
+    "start": "concurrently \"npm:api\" \"npm:dev\"",
     "build": "vite build",
     "preview": "vite preview",
     "lint": "npm run build && eslint src/*.html dist/*.html src/*.js *.js scripts/*.mjs && npm run lint:styles",
