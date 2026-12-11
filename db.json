@@ -10,7 +10,7 @@
       "rating": 4.8,
       "durationWeeks": 12,
       "price": 199,
-      "likes": 20,
+      "likes": 21,
       "publishedAt": "2026-01-01",
       "description": "This course introduces the fundamentals of frontend development and teaches you how to create modern, responsive websites. You will work with HTML, CSS and JavaScript while building practical projects and developing skills you can apply in real-world development.",
       "outcomes": [
@@ -30,7 +30,7 @@
       "rating": 4.9,
       "durationWeeks": 10,
       "price": 179,
-      "likes": 23,
+      "likes": 24,
       "publishedAt": "2026-01-02",
       "description": "Learn how to design intuitive digital interfaces from user research to interactive prototypes.",
       "outcomes": [
@@ -110,7 +110,7 @@
       "rating": 4.9,
       "durationWeeks": 10,
       "price": 219,
-      "likes": 35,
+      "likes": 36,
       "publishedAt": "2026-01-06",
       "description": "Take your UI craft to the next level with design tokens, auto-layout mastery, and developer handoff.",
       "outcomes": [
@@ -190,7 +190,7 @@
       "rating": 4.9,
       "durationWeeks": 15,
       "price": 204,
-      "likes": 47,
+      "likes": 48,
       "publishedAt": "2026-01-10",
       "description": "Cover Node.js architecture, database modeling, authentication, and API security best practices.",
       "outcomes": [

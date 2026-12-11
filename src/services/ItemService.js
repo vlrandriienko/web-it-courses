@@ -107,6 +107,12 @@ export class ItemService {
     }
   }
 
+  async setLikes(id, likes) {
+    const { data } = await this.client.patch(`/courses/${id}`, { likes });
+    this.cache.clear();
+    return data;
+  }
+
   async createEnrollment(payload) {
     try {
       const response = await this.client.post('/enrollments', {

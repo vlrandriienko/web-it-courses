@@ -7,10 +7,11 @@ const courseImages = {
 const fallbackImage = new URL('../assets/img/course-preview-680.jpg', import.meta.url).href;
 
 export class ListView {
-  constructor(root, { onRetry, onClearFilters } = {}) {
+  constructor(root, { onRetry, onClearFilters, isLiked } = {}) {
     this.root = root;
     this.onRetry = onRetry;
     this.onClearFilters = onClearFilters;
+    this.isLiked = isLiked;
   }
 
   renderLoading(count = 6) {
@@ -74,6 +75,8 @@ export class ListView {
     const instructorName = item.instructor?.name ?? 'Codeva Instructor';
     const category = item.category.trim().toLowerCase();
     const image = courseImages[category] ?? fallbackImage;
+    const likesCount = Number(item.likes ?? 0);
+    const liked = this.isLiked?.(item.id) ?? false;
     return `
       <li class="course-grid__item">
         <article class="course-card" data-id="${item.id}">
@@ -81,14 +84,25 @@ export class ListView {
           <div class="course-card__body">
             <span class="course-card__category">${item.category.toUpperCase()}</span>
             <h3 class="course-card__title">
-              <a class="course-card__link" href="details.html?id=${item.id}">${item.title}</a>
+              <a class="course-card__link" href="#/item/${encodeURIComponent(item.id)}">${item.title}</a>
             </h3>
             <p class="course-card__author">by ${instructorName}</p>
             <div class="course-card__meta">
               <span class="course-card__rating">&#9733; ${item.rating}</span>
               <span class="course-card__duration">${item.durationWeeks} weeks &middot; ${item.level}</span>
             </div>
-            <a class="button button--primary course-card__button" href="details.html?id=${item.id}">View course</a>
+            <div class="course-card__actions">
+              <a class="button button--primary course-card__button" href="#/item/${encodeURIComponent(item.id)}">View course</a>
+              <button
+                class="course-card__like${liked ? ' course-card__like--active' : ''}"
+                type="button"
+                data-action="like"
+                data-liked="${liked}"
+                data-likes="${likesCount}"
+                aria-label="${liked ? 'Unlike' : 'Like'} this course"
+                aria-pressed="${liked}"
+              >${liked ? '&hearts;' : '&#9825;'}</button>
+            </div>
           </div>
         </article>
       </li>
