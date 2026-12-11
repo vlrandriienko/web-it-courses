@@ -1371,5 +1371,14 @@
       "text": "Good course with useful examples and clear structure throughout all modules."
     }
   ],
-  "enrollments": []
+  "enrollments": [
+    {
+      "fullName": "Valeriia Andriienko",
+      "email": "vlr.andriienko@gmail.com",
+      "courseId": 1,
+      "courseTitle": "Frontend Development",
+      "createdAt": "2026-12-11T17:39:11.144Z",
+      "id": 1
+    }
+  ]
 }

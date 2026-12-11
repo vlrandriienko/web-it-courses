@@ -1,3 +1,12 @@
+const previewImages = {
+  webp340: new URL('../assets/img/course-preview-340.webp', import.meta.url).href,
+  webp680: new URL('../assets/img/course-preview-680.webp', import.meta.url).href,
+  webp1360: new URL('../assets/img/course-preview-1360.webp', import.meta.url).href,
+  jpg340: new URL('../assets/img/course-preview-340.jpg', import.meta.url).href,
+  jpg680: new URL('../assets/img/course-preview-680.jpg', import.meta.url).href,
+  jpg1360: new URL('../assets/img/course-preview-1360.jpg', import.meta.url).href,
+};
+
 export class ListView {
   constructor(root, { onRetry, onClearFilters } = {}) {
     this.root = root;
@@ -45,8 +54,8 @@ export class ListView {
       <li class="course-grid__item">
         <article class="course-card" data-id="${item.id}">
           <picture class="course-card__picture">
-            <source type="image/webp" srcset="assets/img/course-preview-340.webp 340w, assets/img/course-preview-680.webp 680w, assets/img/course-preview-1360.webp 1360w" sizes="(min-width: 1280px) 344px, (min-width: 768px) calc(50vw - 76px), (min-width: 360px) calc(100vw - 72px), calc(100vw - 64px)">
-            <img class="course-card__img" src="assets/img/course-preview-680.jpg" srcset="assets/img/course-preview-340.jpg 340w, assets/img/course-preview-680.jpg 680w, assets/img/course-preview-1360.jpg 1360w" sizes="(min-width: 1280px) 344px, (min-width: 768px) calc(50vw - 76px), (min-width: 360px) calc(100vw - 72px), calc(100vw - 64px)" width="680" height="360" alt="" loading="lazy">
+            <source type="image/webp" srcset="${previewImages.webp340} 340w, ${previewImages.webp680} 680w, ${previewImages.webp1360} 1360w" sizes="(min-width: 1280px) 344px, (min-width: 768px) calc(50vw - 76px), (min-width: 360px) calc(100vw - 72px), calc(100vw - 64px)">
+            <img class="course-card__img" src="${previewImages.jpg680}" srcset="${previewImages.jpg340} 340w, ${previewImages.jpg680} 680w, ${previewImages.jpg1360} 1360w" sizes="(min-width: 1280px) 344px, (min-width: 768px) calc(50vw - 76px), (min-width: 360px) calc(100vw - 72px), calc(100vw - 64px)" width="680" height="360" alt="" loading="lazy">
           </picture>
           <div class="course-card__body">
             <span class="course-card__category">${item.category.toUpperCase()}</span>
