@@ -11,7 +11,7 @@
     @include a.flex(row, center, center);
 
     height: 100%;
-    min-height: a.rem(a.$control-height);
+    min-height: a.rem(76px);
     padding: a.$space-3 a.$space-5;
     border-radius: a.rem(a.$radius-control);
     background: var(--color-panel);

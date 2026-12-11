@@ -70,10 +70,13 @@
   background: var(--color-panel-hover);
 }
 
-.pagination__btn--active,
-.pagination__btn--active:hover {
+.pagination__btn--active {
   background: var(--color-accent);
   color: var(--color-on-accent);
+}
+
+.pagination__btn--active:hover:not(:disabled) {
+  background: var(--color-accent-hover);
 }
 
 .pagination__btn:disabled {
