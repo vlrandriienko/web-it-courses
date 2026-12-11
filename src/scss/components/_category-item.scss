@@ -8,33 +8,23 @@
   }
 
   &__link {
-    @include a.flex(column, center, stretch);
+    @include a.flex(row, center, center);
 
-    min-height: a.rem(190px);
     height: 100%;
-    gap: a.$space-3;
-    padding: a.$space-3;
-    border-radius: a.rem(a.$radius-tile);
+    min-height: a.rem(a.$control-height);
+    padding: a.$space-3 a.$space-5;
+    border-radius: a.rem(a.$radius-control);
     background: var(--color-panel);
+    color: var(--color-text);
     text-align: center;
     text-decoration: none;
-  }
-
-  &__img {
-    display: block;
-    width: 100%;
-    aspect-ratio: 16 / 9;
-    border-radius: a.rem(a.$radius-control);
-    object-fit: cover;
   }
 
   &__link:hover {
     background: var(--color-panel-hover);
   }
 
-  @include a.media-up(lg) {
-    &__link {
-      min-height: a.rem(220px);
-    }
+  &__link:focus-visible {
+    outline-color: var(--color-accent);
   }
 }
