@@ -63,35 +63,67 @@
         <!-- Форма з особистими даними студента -->
         <section class="form-container" aria-labelledby="form-title">
           <h2 class="form-container__title u-mb-6" id="form-title" data-i18n="enrollment.form">Enrollment form</h2>
+          <div class="form-status" data-status role="status" aria-live="polite"></div>
 
-          <form class="enrollment-form" action="form.html" method="post" aria-describedby="enrollment-note">
-            <p class="enrollment-form__note" id="enrollment-note" data-i18n="enrollment.demoNote">This is a demo. Your details stay on this page.</p>
-            <!-- Підписи та перевірка обов’язкових полів засобами браузера -->
+          <form class="enrollment-form" action="/enrollments" method="post" novalidate>
             <fieldset class="enrollment-form__fieldset">
               <legend class="visually-hidden" data-i18n="enrollment.visuallyHidden">Student Personal Details</legend>
 
               <div class="form-group">
                 <label class="form-group__label" for="full-name" data-i18n="enrollment.name">Full name</label>
-                <input class="form-group__input" id="full-name" name="fullName" type="text" required minlength="2" maxlength="60" autocomplete="name" placeholder="Enter your full name" data-i18n-placeholder="enrollment.namePlaceholder">
+                <input
+                  class="form-group__input"
+                  id="full-name"
+                  name="fullName"
+                  type="text"
+                  required
+                  minlength="2"
+                  maxlength="60"
+                  pattern="[A-Za-zА-Яа-яІіЇїЄєҐґ'\-\s]{2,60}"
+                  autocomplete="name"
+                  aria-describedby="error-fullName"
+                  placeholder="Enter your full name"
+                  data-i18n-placeholder="enrollment.namePlaceholder"
+                >
+                <p class="form-group__error" id="error-fullName" data-error-for="fullName"></p>
               </div>
 
               <div class="form-group">
                 <label class="form-group__label" for="email" data-i18n="enrollment.email">Email address</label>
-                <input class="form-group__input" id="email" name="email" type="email" required autocomplete="email" placeholder="Enter your email" data-i18n-placeholder="enrollment.emailPlaceholder">
+                <input
+                  class="form-group__input"
+                  id="email"
+                  name="email"
+                  type="email"
+                  required
+                  maxlength="100"
+                  autocomplete="email"
+                  aria-describedby="error-email"
+                  placeholder="Enter your email"
+                  data-i18n-placeholder="enrollment.emailPlaceholder"
+                >
+                <p class="form-group__error" id="error-email" data-error-for="email"></p>
               </div>
 
-              <!-- Курс уже вибрано в макеті, тому передаємо його прихованим полем -->
-              <input type="hidden" name="course" value="frontend">
+              <div class="form-group">
+                <label class="form-group__label" for="selected-course">Selected course</label>
+                <select
+                  class="form-group__select"
+                  id="selected-course"
+                  name="courseId"
+                  required
+                  aria-describedby="error-courseId"
+                >
+                  <option value="1">Frontend Development</option>
+                </select>
+                <p class="form-group__error" id="error-courseId" data-error-for="courseId"></p>
+              </div>
             </fieldset>
 
-            <button class="button button--primary enrollment-form__submit" type="submit" disabled data-i18n="enrollment.button">
+            <button class="button button--primary enrollment-form__submit" type="submit" data-i18n="enrollment.button">
               Complete enrollment
             </button>
           </form>
-          <p class="form-container__status u-mt-6" role="status" id="enrollment-status"></p>
-          <template id="enrollment-confirmation">
-            <span data-i18n="enrollment.demoSuccess">Demo enrollment complete.</span>
-          </template>
         </section>
 
         <!-- Картка вибраного курсу -->
@@ -137,5 +169,7 @@
     </div>
   </footer>
   <!-- Кінець EJS:footer -->
+
+  <script type="module" src="./js/form.js"></script>
 </body>
 </html>
