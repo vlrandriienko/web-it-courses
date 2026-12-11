@@ -42,6 +42,8 @@ function populateCourse(course) {
   const titleEl = document.querySelector('#course-title');
   const subtitleEl = document.querySelector('.course-hero__subtitle');
   const metaItems = document.querySelectorAll('.course-meta__item');
+  const levelLabelEl = metaItems[2]?.previousElementSibling;
+  const aboutSection = document.querySelector('[aria-labelledby="about-title"]');
   const aboutTextEl = document.querySelector('[aria-labelledby="about-title"] .course-section__text');
   const outcomesListEl = document.querySelector('.outcomes-list');
   const instructorNameEl = document.querySelector('.instructor-card__name');
@@ -59,20 +61,32 @@ function populateCourse(course) {
   if (metaItems[1]) metaItems[1].textContent = `${course.durationWeeks} weeks`;
   if (metaItems[2]) {
     metaItems[2].textContent = course.level.charAt(0).toUpperCase() + course.level.slice(1);
+    metaItems[2].hidden = false;
+    if (levelLabelEl) levelLabelEl.hidden = false;
   }
 
-  if (aboutTextEl) aboutTextEl.textContent = course.description;
+  if (aboutTextEl && course.description) {
+    aboutTextEl.textContent = course.description;
+    aboutSection.hidden = false;
+  }
 
-  if (outcomesListEl && Array.isArray(course.outcomes)) {
+  if (outcomesListEl && Array.isArray(course.outcomes) && course.outcomes.length) {
     outcomesListEl.innerHTML = course.outcomes
       .map((item) => `<li class="outcomes-list__item">&#10003; ${item}</li>`)
       .join('');
+    outcomesListEl.closest('.course-section').hidden = false;
   }
 
   if (course.instructor) {
     if (instructorNameEl) instructorNameEl.textContent = course.instructor.name;
-    if (instructorRoleEl) instructorRoleEl.textContent = course.instructor.role;
-    if (instructorBioEl) instructorBioEl.textContent = course.instructor.bio;
+    if (instructorRoleEl && course.instructor.role) {
+      instructorRoleEl.textContent = course.instructor.role;
+      instructorRoleEl.hidden = false;
+    }
+    if (instructorBioEl && course.instructor.bio) {
+      instructorBioEl.textContent = course.instructor.bio;
+      instructorBioEl.hidden = false;
+    }
     const instructorId = course.instructor.id ?? course.instructorId;
     const instructorImage = instructorImages[instructorId];
     if (instructorImageEl && instructorImage) instructorImageEl.src = instructorImage;
@@ -94,6 +108,7 @@ function populateCourse(course) {
       `,
       )
       .join('');
+    if (course.reviews.length) reviewsGridEl.closest('.course-section').hidden = false;
   }
 
   if (enrollBtn) {
