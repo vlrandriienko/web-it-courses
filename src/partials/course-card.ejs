@@ -1,11 +1,15 @@
-<% const imageSizes = '(min-width: 1280px) 344px, (min-width: 768px) calc(50vw - 76px), (min-width: 360px) calc(100vw - 72px), calc(100vw - 64px)'; -%>
+<%
+const categoryImages = {
+  FRONTEND: 'assets/img/course-frontend.svg',
+  BACKEND: 'assets/img/course-backend.svg',
+  'UI/UX DESIGN': 'assets/img/course-uiux.svg',
+  'DATA SCIENCE': 'assets/img/course-data-science.svg',
+};
+const courseImage = categoryImages[course.category.toUpperCase()] ?? 'assets/img/course-preview-680.jpg';
+-%>
 <!-- Спільна картка курсу: дані передаються в EJS через об’єкт course -->
 <article class="course-card">
-  <!-- Ширина зображення враховує поля контейнера, проміжки сітки та відступи картки. -->
-  <picture class="course-card__picture">
-    <source type="image/webp" srcset="assets/img/course-preview-340.webp 340w, assets/img/course-preview-680.webp 680w, assets/img/course-preview-1360.webp 1360w" sizes="<%= imageSizes %>">
-    <img class="course-card__img" src="assets/img/course-preview-680.jpg" srcset="assets/img/course-preview-340.jpg 340w, assets/img/course-preview-680.jpg 680w, assets/img/course-preview-1360.jpg 1360w" sizes="<%= imageSizes %>" width="680" height="360" alt="" loading="lazy">
-  </picture>
+  <img class="course-card__img" src="<%= courseImage %>" width="680" height="360" alt="" loading="lazy">
   <!-- Назва, автор, рейтинг і посилання на сторінку курсу -->
   <div class="course-card__body">
     <span class="course-card__category" data-i18n="catalog.<%= course.id %>.category"><%= course.category %></span>

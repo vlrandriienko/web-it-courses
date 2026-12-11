@@ -1,5 +1,21 @@
 import { ItemService } from '../services/ItemService.js';
 
+const instructorImages = {
+  1: new URL('../assets/img/emma-wilson.jpg', import.meta.url).href,
+  2: new URL('../assets/img/olivia-brown.jpg', import.meta.url).href,
+  3: new URL('../assets/img/daniel-lee.jpg', import.meta.url).href,
+  4: new URL('../assets/img/james-carter.jpg', import.meta.url).href,
+  5: new URL('../assets/img/sophia-miller.jpg', import.meta.url).href,
+  6: new URL('../assets/img/alex-morgan.jpg', import.meta.url).href,
+};
+const courseIdsBySlug = {
+  frontend: '1',
+  uiux: '2',
+  python: '3',
+  backend: '4',
+  javascript: '5',
+  'advanced-ui': '6',
+};
 const service = new ItemService();
 const detailsContainer = document.querySelector('.course-details');
 
@@ -29,6 +45,7 @@ function populateCourse(course) {
   const aboutTextEl = document.querySelector('[aria-labelledby="about-title"] .course-section__text');
   const outcomesListEl = document.querySelector('.outcomes-list');
   const instructorNameEl = document.querySelector('.instructor-card__name');
+  const instructorImageEl = document.querySelector('.instructor-card__avatar');
   const instructorRoleEl = document.querySelector('.instructor-card__role');
   const instructorBioEl = document.querySelector('.instructor-card__bio');
   const reviewsGridEl = document.querySelector('.reviews-grid');
@@ -56,6 +73,9 @@ function populateCourse(course) {
     if (instructorNameEl) instructorNameEl.textContent = course.instructor.name;
     if (instructorRoleEl) instructorRoleEl.textContent = course.instructor.role;
     if (instructorBioEl) instructorBioEl.textContent = course.instructor.bio;
+    const instructorId = course.instructor.id ?? course.instructorId;
+    const instructorImage = instructorImages[instructorId];
+    if (instructorImageEl && instructorImage) instructorImageEl.src = instructorImage;
   }
 
   if (reviewsGridEl && Array.isArray(course.reviews)) {
@@ -85,7 +105,7 @@ async function init() {
   const params = new URLSearchParams(window.location.search);
   const rawId = params.get('id');
   const slug = params.get('course');
-  const id = rawId || SLUG_TO_ID[slug] || '1';
+  const id = rawId || courseIdsBySlug[slug] || '1';
 
   try {
     const course = await service.getById(id);

@@ -87,11 +87,7 @@
           <!-- Початок EJS:course-card {"course":"frontend"} -->
           <!-- Спільна картка курсу: дані передаються в EJS через об’єкт course -->
           <article class="course-card">
-            <!-- Ширина зображення враховує поля контейнера, проміжки сітки та відступи картки. -->
-            <picture class="course-card__picture">
-              <source type="image/webp" srcset="assets/img/course-preview-340.webp 340w, assets/img/course-preview-680.webp 680w, assets/img/course-preview-1360.webp 1360w" sizes="(min-width: 1280px) 344px, (min-width: 768px) calc(50vw - 76px), (min-width: 360px) calc(100vw - 72px), calc(100vw - 64px)">
-              <img class="course-card__img" src="assets/img/course-preview-680.jpg" srcset="assets/img/course-preview-340.jpg 340w, assets/img/course-preview-680.jpg 680w, assets/img/course-preview-1360.jpg 1360w" sizes="(min-width: 1280px) 344px, (min-width: 768px) calc(50vw - 76px), (min-width: 360px) calc(100vw - 72px), calc(100vw - 64px)" width="680" height="360" alt="" loading="lazy">
-            </picture>
+            <img class="course-card__img" src="assets/img/course-frontend.svg" width="680" height="360" alt="" loading="lazy">
             <!-- Назва, автор, рейтинг і посилання на сторінку курсу -->
             <div class="course-card__body">
               <span class="course-card__category" data-i18n="catalog.frontend.category">FRONTEND</span>
@@ -114,11 +110,7 @@
           <!-- Початок EJS:course-card {"course":"uiux"} -->
           <!-- Спільна картка курсу: дані передаються в EJS через об’єкт course -->
           <article class="course-card">
-            <!-- Ширина зображення враховує поля контейнера, проміжки сітки та відступи картки. -->
-            <picture class="course-card__picture">
-              <source type="image/webp" srcset="assets/img/course-preview-340.webp 340w, assets/img/course-preview-680.webp 680w, assets/img/course-preview-1360.webp 1360w" sizes="(min-width: 1280px) 344px, (min-width: 768px) calc(50vw - 76px), (min-width: 360px) calc(100vw - 72px), calc(100vw - 64px)">
-              <img class="course-card__img" src="assets/img/course-preview-680.jpg" srcset="assets/img/course-preview-340.jpg 340w, assets/img/course-preview-680.jpg 680w, assets/img/course-preview-1360.jpg 1360w" sizes="(min-width: 1280px) 344px, (min-width: 768px) calc(50vw - 76px), (min-width: 360px) calc(100vw - 72px), calc(100vw - 64px)" width="680" height="360" alt="" loading="lazy">
-            </picture>
+            <img class="course-card__img" src="assets/img/course-uiux.svg" width="680" height="360" alt="" loading="lazy">
             <!-- Назва, автор, рейтинг і посилання на сторінку курсу -->
             <div class="course-card__body">
               <span class="course-card__category" data-i18n="catalog.uiux.category">UI/UX DESIGN</span>
@@ -141,11 +133,7 @@
           <!-- Початок EJS:course-card {"course":"python"} -->
           <!-- Спільна картка курсу: дані передаються в EJS через об’єкт course -->
           <article class="course-card">
-            <!-- Ширина зображення враховує поля контейнера, проміжки сітки та відступи картки. -->
-            <picture class="course-card__picture">
-              <source type="image/webp" srcset="assets/img/course-preview-340.webp 340w, assets/img/course-preview-680.webp 680w, assets/img/course-preview-1360.webp 1360w" sizes="(min-width: 1280px) 344px, (min-width: 768px) calc(50vw - 76px), (min-width: 360px) calc(100vw - 72px), calc(100vw - 64px)">
-              <img class="course-card__img" src="assets/img/course-preview-680.jpg" srcset="assets/img/course-preview-340.jpg 340w, assets/img/course-preview-680.jpg 680w, assets/img/course-preview-1360.jpg 1360w" sizes="(min-width: 1280px) 344px, (min-width: 768px) calc(50vw - 76px), (min-width: 360px) calc(100vw - 72px), calc(100vw - 64px)" width="680" height="360" alt="" loading="lazy">
-            </picture>
+            <img class="course-card__img" src="assets/img/course-data-science.svg" width="680" height="360" alt="" loading="lazy">
             <!-- Назва, автор, рейтинг і посилання на сторінку курсу -->
             <div class="course-card__body">
               <span class="course-card__category" data-i18n="catalog.python.category">DATA SCIENCE</span>
@@ -173,28 +161,40 @@
         <li class="category-grid__item">
           <article class="category-item">
             <h3 class="category-item__title">
-              <a class="category-item__link" href="list.html?category=Frontend" data-i18n="home.categoryItemLink">Frontend</a>
+              <a class="category-item__link" href="list.html?category=Frontend">
+                <img class="category-item__img" src="assets/img/course-frontend.svg" width="680" height="360" alt="" loading="lazy">
+                <span data-i18n="home.categoryItemLink">Frontend</span>
+              </a>
             </h3>
           </article>
         </li>
         <li class="category-grid__item">
           <article class="category-item">
             <h3 class="category-item__title">
-              <a class="category-item__link" href="list.html?category=Backend" data-i18n="home.categoryItemLink2">Backend</a>
+              <a class="category-item__link" href="list.html?category=Backend">
+                <img class="category-item__img" src="assets/img/course-backend.svg" width="680" height="360" alt="" loading="lazy">
+                <span data-i18n="home.categoryItemLink2">Backend</span>
+              </a>
             </h3>
           </article>
         </li>
         <li class="category-grid__item">
           <article class="category-item">
             <h3 class="category-item__title">
-              <a class="category-item__link" href="list.html?category=UI/UX Design" data-i18n="home.categoryItemLink3">UI/UX Design</a>
+              <a class="category-item__link" href="list.html?category=UI/UX Design">
+                <img class="category-item__img" src="assets/img/course-uiux.svg" width="680" height="360" alt="" loading="lazy">
+                <span data-i18n="home.categoryItemLink3">UI/UX Design</span>
+              </a>
             </h3>
           </article>
         </li>
         <li class="category-grid__item">
           <article class="category-item">
             <h3 class="category-item__title">
-              <a class="category-item__link" href="list.html?category=Data Science" data-i18n="home.categoryItemLink4">Data Science</a>
+              <a class="category-item__link" href="list.html?category=Data Science">
+                <img class="category-item__img" src="assets/img/course-data-science.svg" width="680" height="360" alt="" loading="lazy">
+                <span data-i18n="home.categoryItemLink4">Data Science</span>
+              </a>
             </h3>
           </article>
         </li>

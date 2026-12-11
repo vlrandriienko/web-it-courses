@@ -8,15 +8,24 @@
   }
 
   &__link {
-    @include a.flex(row, center, center);
+    @include a.flex(column, center, stretch);
 
-    min-height: a.rem(80px);
+    min-height: a.rem(190px);
     height: 100%;
-    padding: a.$space-2;
+    gap: a.$space-3;
+    padding: a.$space-3;
     border-radius: a.rem(a.$radius-tile);
     background: var(--color-panel);
     text-align: center;
     text-decoration: none;
+  }
+
+  &__img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border-radius: a.rem(a.$radius-control);
+    object-fit: cover;
   }
 
   &__link:hover {
@@ -25,7 +34,7 @@
 
   @include a.media-up(lg) {
     &__link {
-      min-height: a.rem(100px);
+      min-height: a.rem(220px);
     }
   }
 }

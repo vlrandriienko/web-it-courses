@@ -1,11 +1,10 @@
-const previewImages = {
-  webp340: new URL('../assets/img/course-preview-340.webp', import.meta.url).href,
-  webp680: new URL('../assets/img/course-preview-680.webp', import.meta.url).href,
-  webp1360: new URL('../assets/img/course-preview-1360.webp', import.meta.url).href,
-  jpg340: new URL('../assets/img/course-preview-340.jpg', import.meta.url).href,
-  jpg680: new URL('../assets/img/course-preview-680.jpg', import.meta.url).href,
-  jpg1360: new URL('../assets/img/course-preview-1360.jpg', import.meta.url).href,
+const courseImages = {
+  frontend: new URL('../assets/img/course-frontend.svg', import.meta.url).href,
+  backend: new URL('../assets/img/course-backend.svg', import.meta.url).href,
+  'ui/ux design': new URL('../assets/img/course-uiux.svg', import.meta.url).href,
+  'data science': new URL('../assets/img/course-data-science.svg', import.meta.url).href,
 };
+const fallbackImage = new URL('../assets/img/course-preview-680.jpg', import.meta.url).href;
 
 export class ListView {
   constructor(root, { onRetry, onClearFilters } = {}) {
@@ -50,13 +49,12 @@ export class ListView {
 
   cardTemplate(item) {
     const instructorName = item.instructor?.name ?? 'Codeva Instructor';
+    const category = item.category.trim().toLowerCase();
+    const image = courseImages[category] ?? fallbackImage;
     return `
       <li class="course-grid__item">
         <article class="course-card" data-id="${item.id}">
-          <picture class="course-card__picture">
-            <source type="image/webp" srcset="${previewImages.webp340} 340w, ${previewImages.webp680} 680w, ${previewImages.webp1360} 1360w" sizes="(min-width: 1280px) 344px, (min-width: 768px) calc(50vw - 76px), (min-width: 360px) calc(100vw - 72px), calc(100vw - 64px)">
-            <img class="course-card__img" src="${previewImages.jpg680}" srcset="${previewImages.jpg340} 340w, ${previewImages.jpg680} 680w, ${previewImages.jpg1360} 1360w" sizes="(min-width: 1280px) 344px, (min-width: 768px) calc(50vw - 76px), (min-width: 360px) calc(100vw - 72px), calc(100vw - 64px)" width="680" height="360" alt="" loading="lazy">
-          </picture>
+          <img class="course-card__img" src="${image}" width="680" height="360" alt="" loading="lazy">
           <div class="course-card__body">
             <span class="course-card__category">${item.category.toUpperCase()}</span>
             <h3 class="course-card__title">

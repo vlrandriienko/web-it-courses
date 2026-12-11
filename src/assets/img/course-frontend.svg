@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="360" viewBox="0 0 680 360" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="30" y1="20" x2="640" y2="350" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#211638"/>
+      <stop offset="1" stop-color="#101c32"/>
+    </linearGradient>
+    <linearGradient id="pink" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#f464ab"/>
+      <stop offset="1" stop-color="#db2e80"/>
+    </linearGradient>
+    <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#56e3d0"/>
+      <stop offset="1" stop-color="#67a9ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="680" height="360" rx="24" fill="url(#bg)"/>
+  <circle cx="584" cy="72" r="115" fill="#e83e8c" opacity=".12"/>
+  <circle cx="92" cy="320" r="130" fill="#41d7ce" opacity=".08"/>
+  <rect x="58" y="42" width="564" height="276" rx="20" fill="#171a28" stroke="#ffffff" stroke-opacity=".16" stroke-width="2"/>
+  <path d="M58 62c0-11.046 8.954-20 20-20h524c11.046 0 20 8.954 20 20v30H58V62Z" fill="#252637"/>
+  <circle cx="83" cy="66" r="6" fill="#f064a8"/>
+  <circle cx="103" cy="66" r="6" fill="#f4bd67"/>
+  <circle cx="123" cy="66" r="6" fill="#68d9c0"/>
+  <rect x="80" y="116" width="126" height="180" rx="12" fill="#202334"/>
+  <rect x="98" y="137" width="70" height="7" rx="3.5" fill="#596078"/>
+  <rect x="98" y="159" width="89" height="7" rx="3.5" fill="#e83e8c"/>
+  <rect x="98" y="181" width="62" height="7" rx="3.5" fill="#596078"/>
+  <rect x="98" y="203" width="78" height="7" rx="3.5" fill="#596078"/>
+  <rect x="98" y="245" width="86" height="32" rx="8" fill="#302239"/>
+  <path d="m120 261 7 7 14-15" stroke="#f464ab" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="226" y="116" width="226" height="180" rx="12" fill="#111622"/>
+  <text x="248" y="150" fill="#7d8aa6" font-family="monospace" font-size="15">01</text>
+  <text x="277" y="150" fill="#f4bd67" font-family="monospace" font-size="15">const</text>
+  <text x="323" y="150" fill="#f4f4fa" font-family="monospace" font-size="15">buildPage</text>
+  <text x="407" y="150" fill="#8a94ad" font-family="monospace" font-size="15">= () =&gt; {</text>
+  <text x="248" y="180" fill="#7d8aa6" font-family="monospace" font-size="15">02</text>
+  <text x="277" y="180" fill="#57dcca" font-family="monospace" font-size="15">return</text>
+  <text x="329" y="180" fill="#f4f4fa" font-family="monospace" font-size="15">responsiveUI</text>
+  <text x="248" y="210" fill="#7d8aa6" font-family="monospace" font-size="15">03</text>
+  <text x="277" y="210" fill="#f464ab" font-family="monospace" font-size="15">&lt;section&gt;</text>
+  <text x="248" y="240" fill="#7d8aa6" font-family="monospace" font-size="15">04</text>
+  <rect x="277" y="232" width="116" height="8" rx="4" fill="#43506d"/>
+  <text x="248" y="270" fill="#7d8aa6" font-family="monospace" font-size="15">05</text>
+  <rect x="277" y="262" width="82" height="8" rx="4" fill="#43506d"/>
+  <rect x="472" y="116" width="128" height="180" rx="12" fill="#f8f6fb"/>
+  <rect x="472" y="116" width="128" height="42" rx="12" fill="#f1edf6"/>
+  <path d="M472 146h128v12H472z" fill="#f1edf6"/>
+  <circle cx="489" cy="137" r="5" fill="#e83e8c"/>
+  <rect x="505" y="133" width="72" height="7" rx="3.5" fill="#c6bfd2"/>
+  <rect x="486" y="176" width="100" height="52" rx="8" fill="url(#cyan)" opacity=".92"/>
+  <rect x="486" y="240" width="60" height="7" rx="3.5" fill="#302b3b"/>
+  <rect x="486" y="255" width="92" height="6" rx="3" fill="#d0cad7"/>
+  <rect x="486" y="270" width="70" height="6" rx="3" fill="#d0cad7"/>
+</svg>
