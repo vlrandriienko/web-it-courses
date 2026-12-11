@@ -1,0 +1,101 @@
+import { ItemService } from '../services/ItemService.js';
+
+const service = new ItemService();
+const detailsContainer = document.querySelector('.course-details');
+
+function renderNotFound(message = 'Course not found') {
+  if (!detailsContainer) return;
+  detailsContainer.innerHTML = `
+    <section class="course-section" role="alert">
+      <h1 class="course-hero__title">${message}</h1>
+      <p class="course-section__text">The requested course does not exist or the API server is offline.</p>
+      <a class="button button--primary" href="list.html">Browse courses</a>
+    </section>
+  `;
+}
+
+function renderStars(rating) {
+  const full = Math.round(Number(rating) || 5);
+  return '&#9733;'.repeat(full) + '&#9734;'.repeat(Math.max(0, 5 - full));
+}
+
+function populateCourse(course) {
+  document.title = `${course.title} | Codeva`;
+
+  const categoryEl = document.querySelector('.course-hero__category');
+  const titleEl = document.querySelector('#course-title');
+  const subtitleEl = document.querySelector('.course-hero__subtitle');
+  const metaItems = document.querySelectorAll('.course-meta__item');
+  const aboutTextEl = document.querySelector('[aria-labelledby="about-title"] .course-section__text');
+  const outcomesListEl = document.querySelector('.outcomes-list');
+  const instructorNameEl = document.querySelector('.instructor-card__name');
+  const instructorRoleEl = document.querySelector('.instructor-card__role');
+  const instructorBioEl = document.querySelector('.instructor-card__bio');
+  const reviewsGridEl = document.querySelector('.reviews-grid');
+  const enrollBtn = document.querySelector('.course-cta-card__button');
+
+  if (categoryEl) categoryEl.textContent = course.category.toUpperCase();
+  if (titleEl) titleEl.textContent = course.title;
+  if (subtitleEl) subtitleEl.textContent = course.subtitle ?? course.description;
+
+  if (metaItems[0]) metaItems[0].innerHTML = `&#9733; ${course.rating}`;
+  if (metaItems[1]) metaItems[1].textContent = `${course.durationWeeks} weeks`;
+  if (metaItems[2]) {
+    metaItems[2].textContent = course.level.charAt(0).toUpperCase() + course.level.slice(1);
+  }
+
+  if (aboutTextEl) aboutTextEl.textContent = course.description;
+
+  if (outcomesListEl && Array.isArray(course.outcomes)) {
+    outcomesListEl.innerHTML = course.outcomes
+      .map((item) => `<li class="outcomes-list__item">&#10003; ${item}</li>`)
+      .join('');
+  }
+
+  if (course.instructor) {
+    if (instructorNameEl) instructorNameEl.textContent = course.instructor.name;
+    if (instructorRoleEl) instructorRoleEl.textContent = course.instructor.role;
+    if (instructorBioEl) instructorBioEl.textContent = course.instructor.bio;
+  }
+
+  if (reviewsGridEl && Array.isArray(course.reviews)) {
+    reviewsGridEl.innerHTML = course.reviews
+      .map(
+        (review) => `
+        <li class="reviews-grid__item">
+          <blockquote class="review-card">
+            <p class="review-card__rating">
+              <span role="img" aria-label="${review.rating} out of 5 stars">${renderStars(review.rating)}</span>
+            </p>
+            <p class="review-card__text">&ldquo;${review.text}&rdquo;</p>
+            <footer class="review-card__author">&mdash; ${review.author}</footer>
+          </blockquote>
+        </li>
+      `,
+      )
+      .join('');
+  }
+
+  if (enrollBtn) {
+    enrollBtn.href = `form.html?courseId=${course.id}`;
+  }
+}
+
+async function init() {
+  const params = new URLSearchParams(window.location.search);
+  const id = params.get('id');
+
+  if (!id) {
+    renderNotFound('Course not specified');
+    return;
+  }
+
+  try {
+    const course = await service.getById(id);
+    populateCourse(course);
+  } catch (error) {
+    renderNotFound(error.message);
+  }
+}
+
+init();

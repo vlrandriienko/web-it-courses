@@ -75,7 +75,8 @@
     "reviewCardAuthor3": "— Emily Davis",
     "accessibleEnrollmentWidget": "Enrollment widget",
     "accessible5OutOf5Stars": "5 out of 5 stars",
-    "accessible4OutOf5Stars": "4 out of 5 stars"
+    "accessible4OutOf5Stars": "4 out of 5 stars",
+    "courseHeroBack": "Back to courses"
   },
   "enrollment": {
     "title": "Enroll in a course",
