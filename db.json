@@ -1,0 +1,1375 @@
+{
+  "courses": [
+    {
+      "id": 1,
+      "title": "Frontend Development",
+      "subtitle": "Learn to build modern, responsive websites using HTML, CSS and JavaScript.",
+      "category": "Frontend",
+      "instructorId": 1,
+      "level": "beginner",
+      "rating": 4.8,
+      "durationWeeks": 12,
+      "price": 199,
+      "likes": 20,
+      "publishedAt": "2026-01-01",
+      "description": "This course introduces the fundamentals of frontend development and teaches you how to create modern, responsive websites. You will work with HTML, CSS and JavaScript while building practical projects and developing skills you can apply in real-world development.",
+      "outcomes": [
+        "Build responsive layouts",
+        "Structure pages with HTML & CSS",
+        "Add interactivity with JavaScript",
+        "Work with APIs and real-world data"
+      ]
+    },
+    {
+      "id": 2,
+      "title": "UI/UX Design Fundamentals",
+      "subtitle": "Master user-centered design principles, wireframing, and prototyping in Figma.",
+      "category": "UI/UX Design",
+      "instructorId": 2,
+      "level": "beginner",
+      "rating": 4.9,
+      "durationWeeks": 10,
+      "price": 179,
+      "likes": 23,
+      "publishedAt": "2026-01-02",
+      "description": "Learn how to design intuitive digital interfaces from user research to interactive prototypes.",
+      "outcomes": [
+        "Create wireframes and user flows",
+        "Build scalable Figma component libraries",
+        "Apply typography and color systems",
+        "Conduct usability testing"
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Python for Data Science",
+      "subtitle": "Analyze real-world datasets and build predictive models using Python.",
+      "category": "Data Science",
+      "instructorId": 3,
+      "level": "intermediate",
+      "rating": 4.7,
+      "durationWeeks": 14,
+      "price": 249,
+      "likes": 26,
+      "publishedAt": "2026-01-03",
+      "description": "Hands-on introduction to data manipulation, statistical analysis, and machine learning workflows.",
+      "outcomes": [
+        "Clean and analyze datasets with Python",
+        "Build visualizations with Pandas & Matplotlib",
+        "Train introductory ML models",
+        "Evaluate model accuracy on real data"
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Backend Development",
+      "subtitle": "Build fast, secure REST APIs and scalable server-side applications.",
+      "category": "Backend",
+      "instructorId": 4,
+      "level": "intermediate",
+      "rating": 4.8,
+      "durationWeeks": 12,
+      "price": 229,
+      "likes": 29,
+      "publishedAt": "2026-01-04",
+      "description": "Cover Node.js architecture, database modeling, authentication, and API security best practices.",
+      "outcomes": [
+        "Design RESTful API endpoints",
+        "Work with relational and NoSQL databases",
+        "Implement authentication and validation",
+        "Deploy and monitor server applications"
+      ]
+    },
+    {
+      "id": 5,
+      "title": "JavaScript Essentials",
+      "subtitle": "Understand modern ES6+ syntax, asynchronous code, and DOM manipulation.",
+      "category": "Frontend",
+      "instructorId": 5,
+      "level": "beginner",
+      "rating": 4.6,
+      "durationWeeks": 8,
+      "price": 149,
+      "likes": 32,
+      "publishedAt": "2026-01-05",
+      "description": "Build a solid foundation in JavaScript by creating interactive browser applications from scratch.",
+      "outcomes": [
+        "Build responsive layouts",
+        "Structure pages with HTML & CSS",
+        "Add interactivity with JavaScript",
+        "Work with APIs and real-world data"
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Advanced UI Design",
+      "subtitle": "Design multi-brand design systems, tokens, and accessible micro-interactions.",
+      "category": "UI/UX Design",
+      "instructorId": 6,
+      "level": "advanced",
+      "rating": 4.9,
+      "durationWeeks": 10,
+      "price": 219,
+      "likes": 35,
+      "publishedAt": "2026-01-06",
+      "description": "Take your UI craft to the next level with design tokens, auto-layout mastery, and developer handoff.",
+      "outcomes": [
+        "Create wireframes and user flows",
+        "Build scalable Figma component libraries",
+        "Apply typography and color systems",
+        "Conduct usability testing"
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Frontend Development: Part 2",
+      "subtitle": "Learn to build modern, responsive websites using HTML, CSS and JavaScript.",
+      "category": "Frontend",
+      "instructorId": 1,
+      "level": "beginner",
+      "rating": 4.6,
+      "durationWeeks": 12,
+      "price": 129,
+      "likes": 38,
+      "publishedAt": "2026-01-07",
+      "description": "This course introduces the fundamentals of frontend development and teaches you how to create modern, responsive websites. You will work with HTML, CSS and JavaScript while building practical projects and developing skills you can apply in real-world development.",
+      "outcomes": [
+        "Build responsive layouts",
+        "Structure pages with HTML & CSS",
+        "Add interactivity with JavaScript",
+        "Work with APIs and real-world data"
+      ]
+    },
+    {
+      "id": 8,
+      "title": "UI/UX Design Fundamentals: Part 2",
+      "subtitle": "Master user-centered design principles, wireframing, and prototyping in Figma.",
+      "category": "UI/UX Design",
+      "instructorId": 2,
+      "level": "intermediate",
+      "rating": 4.7,
+      "durationWeeks": 13,
+      "price": 154,
+      "likes": 41,
+      "publishedAt": "2026-01-08",
+      "description": "Learn how to design intuitive digital interfaces from user research to interactive prototypes.",
+      "outcomes": [
+        "Create wireframes and user flows",
+        "Build scalable Figma component libraries",
+        "Apply typography and color systems",
+        "Conduct usability testing"
+      ]
+    },
+    {
+      "id": 9,
+      "title": "Python for Data Science: Part 2",
+      "subtitle": "Analyze real-world datasets and build predictive models using Python.",
+      "category": "Data Science",
+      "instructorId": 3,
+      "level": "advanced",
+      "rating": 4.8,
+      "durationWeeks": 14,
+      "price": 179,
+      "likes": 44,
+      "publishedAt": "2026-01-09",
+      "description": "Hands-on introduction to data manipulation, statistical analysis, and machine learning workflows.",
+      "outcomes": [
+        "Clean and analyze datasets with Python",
+        "Build visualizations with Pandas & Matplotlib",
+        "Train introductory ML models",
+        "Evaluate model accuracy on real data"
+      ]
+    },
+    {
+      "id": 10,
+      "title": "Backend Development: Part 2",
+      "subtitle": "Build fast, secure REST APIs and scalable server-side applications.",
+      "category": "Backend",
+      "instructorId": 4,
+      "level": "beginner",
+      "rating": 4.9,
+      "durationWeeks": 15,
+      "price": 204,
+      "likes": 47,
+      "publishedAt": "2026-01-10",
+      "description": "Cover Node.js architecture, database modeling, authentication, and API security best practices.",
+      "outcomes": [
+        "Design RESTful API endpoints",
+        "Work with relational and NoSQL databases",
+        "Implement authentication and validation",
+        "Deploy and monitor server applications"
+      ]
+    },
+    {
+      "id": 11,
+      "title": "JavaScript Essentials: Part 2",
+      "subtitle": "Understand modern ES6+ syntax, asynchronous code, and DOM manipulation.",
+      "category": "Frontend",
+      "instructorId": 5,
+      "level": "intermediate",
+      "rating": 4.5,
+      "durationWeeks": 6,
+      "price": 229,
+      "likes": 50,
+      "publishedAt": "2026-01-11",
+      "description": "Build a solid foundation in JavaScript by creating interactive browser applications from scratch.",
+      "outcomes": [
+        "Build responsive layouts",
+        "Structure pages with HTML & CSS",
+        "Add interactivity with JavaScript",
+        "Work with APIs and real-world data"
+      ]
+    },
+    {
+      "id": 12,
+      "title": "Advanced UI Design: Part 2",
+      "subtitle": "Design multi-brand design systems, tokens, and accessible micro-interactions.",
+      "category": "UI/UX Design",
+      "instructorId": 6,
+      "level": "advanced",
+      "rating": 4.6,
+      "durationWeeks": 7,
+      "price": 254,
+      "likes": 53,
+      "publishedAt": "2026-01-12",
+      "description": "Take your UI craft to the next level with design tokens, auto-layout mastery, and developer handoff.",
+      "outcomes": [
+        "Create wireframes and user flows",
+        "Build scalable Figma component libraries",
+        "Apply typography and color systems",
+        "Conduct usability testing"
+      ]
+    },
+    {
+      "id": 13,
+      "title": "Frontend Development: Part 3",
+      "subtitle": "Learn to build modern, responsive websites using HTML, CSS and JavaScript.",
+      "category": "Frontend",
+      "instructorId": 1,
+      "level": "beginner",
+      "rating": 4.7,
+      "durationWeeks": 8,
+      "price": 129,
+      "likes": 56,
+      "publishedAt": "2026-01-13",
+      "description": "This course introduces the fundamentals of frontend development and teaches you how to create modern, responsive websites. You will work with HTML, CSS and JavaScript while building practical projects and developing skills you can apply in real-world development.",
+      "outcomes": [
+        "Build responsive layouts",
+        "Structure pages with HTML & CSS",
+        "Add interactivity with JavaScript",
+        "Work with APIs and real-world data"
+      ]
+    },
+    {
+      "id": 14,
+      "title": "UI/UX Design Fundamentals: Part 3",
+      "subtitle": "Master user-centered design principles, wireframing, and prototyping in Figma.",
+      "category": "UI/UX Design",
+      "instructorId": 2,
+      "level": "intermediate",
+      "rating": 4.8,
+      "durationWeeks": 9,
+      "price": 154,
+      "likes": 59,
+      "publishedAt": "2026-01-14",
+      "description": "Learn how to design intuitive digital interfaces from user research to interactive prototypes.",
+      "outcomes": [
+        "Create wireframes and user flows",
+        "Build scalable Figma component libraries",
+        "Apply typography and color systems",
+        "Conduct usability testing"
+      ]
+    },
+    {
+      "id": 15,
+      "title": "Python for Data Science: Part 3",
+      "subtitle": "Analyze real-world datasets and build predictive models using Python.",
+      "category": "Data Science",
+      "instructorId": 3,
+      "level": "advanced",
+      "rating": 4.9,
+      "durationWeeks": 10,
+      "price": 179,
+      "likes": 62,
+      "publishedAt": "2026-01-15",
+      "description": "Hands-on introduction to data manipulation, statistical analysis, and machine learning workflows.",
+      "outcomes": [
+        "Clean and analyze datasets with Python",
+        "Build visualizations with Pandas & Matplotlib",
+        "Train introductory ML models",
+        "Evaluate model accuracy on real data"
+      ]
+    },
+    {
+      "id": 16,
+      "title": "Backend Development: Part 3",
+      "subtitle": "Build fast, secure REST APIs and scalable server-side applications.",
+      "category": "Backend",
+      "instructorId": 4,
+      "level": "beginner",
+      "rating": 4.5,
+      "durationWeeks": 11,
+      "price": 204,
+      "likes": 65,
+      "publishedAt": "2026-02-16",
+      "description": "Cover Node.js architecture, database modeling, authentication, and API security best practices.",
+      "outcomes": [
+        "Design RESTful API endpoints",
+        "Work with relational and NoSQL databases",
+        "Implement authentication and validation",
+        "Deploy and monitor server applications"
+      ]
+    },
+    {
+      "id": 17,
+      "title": "JavaScript Essentials: Part 3",
+      "subtitle": "Understand modern ES6+ syntax, asynchronous code, and DOM manipulation.",
+      "category": "Frontend",
+      "instructorId": 5,
+      "level": "intermediate",
+      "rating": 4.6,
+      "durationWeeks": 12,
+      "price": 229,
+      "likes": 68,
+      "publishedAt": "2026-02-17",
+      "description": "Build a solid foundation in JavaScript by creating interactive browser applications from scratch.",
+      "outcomes": [
+        "Build responsive layouts",
+        "Structure pages with HTML & CSS",
+        "Add interactivity with JavaScript",
+        "Work with APIs and real-world data"
+      ]
+    },
+    {
+      "id": 18,
+      "title": "Advanced UI Design: Part 3",
+      "subtitle": "Design multi-brand design systems, tokens, and accessible micro-interactions.",
+      "category": "UI/UX Design",
+      "instructorId": 6,
+      "level": "advanced",
+      "rating": 4.7,
+      "durationWeeks": 13,
+      "price": 254,
+      "likes": 71,
+      "publishedAt": "2026-02-18",
+      "description": "Take your UI craft to the next level with design tokens, auto-layout mastery, and developer handoff.",
+      "outcomes": [
+        "Create wireframes and user flows",
+        "Build scalable Figma component libraries",
+        "Apply typography and color systems",
+        "Conduct usability testing"
+      ]
+    },
+    {
+      "id": 19,
+      "title": "Frontend Development: Part 4",
+      "subtitle": "Learn to build modern, responsive websites using HTML, CSS and JavaScript.",
+      "category": "Frontend",
+      "instructorId": 1,
+      "level": "beginner",
+      "rating": 4.8,
+      "durationWeeks": 14,
+      "price": 129,
+      "likes": 74,
+      "publishedAt": "2026-02-19",
+      "description": "This course introduces the fundamentals of frontend development and teaches you how to create modern, responsive websites. You will work with HTML, CSS and JavaScript while building practical projects and developing skills you can apply in real-world development.",
+      "outcomes": [
+        "Build responsive layouts",
+        "Structure pages with HTML & CSS",
+        "Add interactivity with JavaScript",
+        "Work with APIs and real-world data"
+      ]
+    },
+    {
+      "id": 20,
+      "title": "UI/UX Design Fundamentals: Part 4",
+      "subtitle": "Master user-centered design principles, wireframing, and prototyping in Figma.",
+      "category": "UI/UX Design",
+      "instructorId": 2,
+      "level": "intermediate",
+      "rating": 4.9,
+      "durationWeeks": 15,
+      "price": 154,
+      "likes": 77,
+      "publishedAt": "2026-02-20",
+      "description": "Learn how to design intuitive digital interfaces from user research to interactive prototypes.",
+      "outcomes": [
+        "Create wireframes and user flows",
+        "Build scalable Figma component libraries",
+        "Apply typography and color systems",
+        "Conduct usability testing"
+      ]
+    },
+    {
+      "id": 21,
+      "title": "Python for Data Science: Part 4",
+      "subtitle": "Analyze real-world datasets and build predictive models using Python.",
+      "category": "Data Science",
+      "instructorId": 3,
+      "level": "advanced",
+      "rating": 4.5,
+      "durationWeeks": 6,
+      "price": 179,
+      "likes": 80,
+      "publishedAt": "2026-02-21",
+      "description": "Hands-on introduction to data manipulation, statistical analysis, and machine learning workflows.",
+      "outcomes": [
+        "Clean and analyze datasets with Python",
+        "Build visualizations with Pandas & Matplotlib",
+        "Train introductory ML models",
+        "Evaluate model accuracy on real data"
+      ]
+    },
+    {
+      "id": 22,
+      "title": "Backend Development: Part 4",
+      "subtitle": "Build fast, secure REST APIs and scalable server-side applications.",
+      "category": "Backend",
+      "instructorId": 4,
+      "level": "beginner",
+      "rating": 4.6,
+      "durationWeeks": 7,
+      "price": 204,
+      "likes": 83,
+      "publishedAt": "2026-02-22",
+      "description": "Cover Node.js architecture, database modeling, authentication, and API security best practices.",
+      "outcomes": [
+        "Design RESTful API endpoints",
+        "Work with relational and NoSQL databases",
+        "Implement authentication and validation",
+        "Deploy and monitor server applications"
+      ]
+    },
+    {
+      "id": 23,
+      "title": "JavaScript Essentials: Part 4",
+      "subtitle": "Understand modern ES6+ syntax, asynchronous code, and DOM manipulation.",
+      "category": "Frontend",
+      "instructorId": 5,
+      "level": "intermediate",
+      "rating": 4.7,
+      "durationWeeks": 8,
+      "price": 229,
+      "likes": 86,
+      "publishedAt": "2026-02-23",
+      "description": "Build a solid foundation in JavaScript by creating interactive browser applications from scratch.",
+      "outcomes": [
+        "Build responsive layouts",
+        "Structure pages with HTML & CSS",
+        "Add interactivity with JavaScript",
+        "Work with APIs and real-world data"
+      ]
+    },
+    {
+      "id": 24,
+      "title": "Advanced UI Design: Part 4",
+      "subtitle": "Design multi-brand design systems, tokens, and accessible micro-interactions.",
+      "category": "UI/UX Design",
+      "instructorId": 6,
+      "level": "advanced",
+      "rating": 4.8,
+      "durationWeeks": 9,
+      "price": 254,
+      "likes": 89,
+      "publishedAt": "2026-02-24",
+      "description": "Take your UI craft to the next level with design tokens, auto-layout mastery, and developer handoff.",
+      "outcomes": [
+        "Create wireframes and user flows",
+        "Build scalable Figma component libraries",
+        "Apply typography and color systems",
+        "Conduct usability testing"
+      ]
+    },
+    {
+      "id": 25,
+      "title": "Frontend Development: Part 5",
+      "subtitle": "Learn to build modern, responsive websites using HTML, CSS and JavaScript.",
+      "category": "Frontend",
+      "instructorId": 1,
+      "level": "beginner",
+      "rating": 4.9,
+      "durationWeeks": 10,
+      "price": 129,
+      "likes": 92,
+      "publishedAt": "2026-02-25",
+      "description": "This course introduces the fundamentals of frontend development and teaches you how to create modern, responsive websites. You will work with HTML, CSS and JavaScript while building practical projects and developing skills you can apply in real-world development.",
+      "outcomes": [
+        "Build responsive layouts",
+        "Structure pages with HTML & CSS",
+        "Add interactivity with JavaScript",
+        "Work with APIs and real-world data"
+      ]
+    },
+    {
+      "id": 26,
+      "title": "UI/UX Design Fundamentals: Part 5",
+      "subtitle": "Master user-centered design principles, wireframing, and prototyping in Figma.",
+      "category": "UI/UX Design",
+      "instructorId": 2,
+      "level": "intermediate",
+      "rating": 4.5,
+      "durationWeeks": 11,
+      "price": 154,
+      "likes": 95,
+      "publishedAt": "2026-02-26",
+      "description": "Learn how to design intuitive digital interfaces from user research to interactive prototypes.",
+      "outcomes": [
+        "Create wireframes and user flows",
+        "Build scalable Figma component libraries",
+        "Apply typography and color systems",
+        "Conduct usability testing"
+      ]
+    },
+    {
+      "id": 27,
+      "title": "Python for Data Science: Part 5",
+      "subtitle": "Analyze real-world datasets and build predictive models using Python.",
+      "category": "Data Science",
+      "instructorId": 3,
+      "level": "advanced",
+      "rating": 4.6,
+      "durationWeeks": 12,
+      "price": 179,
+      "likes": 98,
+      "publishedAt": "2026-02-27",
+      "description": "Hands-on introduction to data manipulation, statistical analysis, and machine learning workflows.",
+      "outcomes": [
+        "Clean and analyze datasets with Python",
+        "Build visualizations with Pandas & Matplotlib",
+        "Train introductory ML models",
+        "Evaluate model accuracy on real data"
+      ]
+    },
+    {
+      "id": 28,
+      "title": "Backend Development: Part 5",
+      "subtitle": "Build fast, secure REST APIs and scalable server-side applications.",
+      "category": "Backend",
+      "instructorId": 4,
+      "level": "beginner",
+      "rating": 4.7,
+      "durationWeeks": 13,
+      "price": 204,
+      "likes": 101,
+      "publishedAt": "2026-02-28",
+      "description": "Cover Node.js architecture, database modeling, authentication, and API security best practices.",
+      "outcomes": [
+        "Design RESTful API endpoints",
+        "Work with relational and NoSQL databases",
+        "Implement authentication and validation",
+        "Deploy and monitor server applications"
+      ]
+    },
+    {
+      "id": 29,
+      "title": "JavaScript Essentials: Part 5",
+      "subtitle": "Understand modern ES6+ syntax, asynchronous code, and DOM manipulation.",
+      "category": "Frontend",
+      "instructorId": 5,
+      "level": "intermediate",
+      "rating": 4.8,
+      "durationWeeks": 14,
+      "price": 229,
+      "likes": 104,
+      "publishedAt": "2026-02-01",
+      "description": "Build a solid foundation in JavaScript by creating interactive browser applications from scratch.",
+      "outcomes": [
+        "Build responsive layouts",
+        "Structure pages with HTML & CSS",
+        "Add interactivity with JavaScript",
+        "Work with APIs and real-world data"
+      ]
+    },
+    {
+      "id": 30,
+      "title": "Advanced UI Design: Part 5",
+      "subtitle": "Design multi-brand design systems, tokens, and accessible micro-interactions.",
+      "category": "UI/UX Design",
+      "instructorId": 6,
+      "level": "advanced",
+      "rating": 4.9,
+      "durationWeeks": 15,
+      "price": 254,
+      "likes": 107,
+      "publishedAt": "2026-02-02",
+      "description": "Take your UI craft to the next level with design tokens, auto-layout mastery, and developer handoff.",
+      "outcomes": [
+        "Create wireframes and user flows",
+        "Build scalable Figma component libraries",
+        "Apply typography and color systems",
+        "Conduct usability testing"
+      ]
+    },
+    {
+      "id": 31,
+      "title": "Frontend Development: Part 6",
+      "subtitle": "Learn to build modern, responsive websites using HTML, CSS and JavaScript.",
+      "category": "Frontend",
+      "instructorId": 1,
+      "level": "beginner",
+      "rating": 4.5,
+      "durationWeeks": 6,
+      "price": 129,
+      "likes": 110,
+      "publishedAt": "2026-02-03",
+      "description": "This course introduces the fundamentals of frontend development and teaches you how to create modern, responsive websites. You will work with HTML, CSS and JavaScript while building practical projects and developing skills you can apply in real-world development.",
+      "outcomes": [
+        "Build responsive layouts",
+        "Structure pages with HTML & CSS",
+        "Add interactivity with JavaScript",
+        "Work with APIs and real-world data"
+      ]
+    },
+    {
+      "id": 32,
+      "title": "UI/UX Design Fundamentals: Part 6",
+      "subtitle": "Master user-centered design principles, wireframing, and prototyping in Figma.",
+      "category": "UI/UX Design",
+      "instructorId": 2,
+      "level": "intermediate",
+      "rating": 4.6,
+      "durationWeeks": 7,
+      "price": 154,
+      "likes": 113,
+      "publishedAt": "2026-02-04",
+      "description": "Learn how to design intuitive digital interfaces from user research to interactive prototypes.",
+      "outcomes": [
+        "Create wireframes and user flows",
+        "Build scalable Figma component libraries",
+        "Apply typography and color systems",
+        "Conduct usability testing"
+      ]
+    }
+  ],
+  "instructors": [
+    {
+      "id": 1,
+      "name": "Emma Wilson",
+      "role": "Frontend Developer & Instructor",
+      "bio": "Frontend developer with 7+ years of experience building modern web applications."
+    },
+    {
+      "id": 2,
+      "name": "Olivia Brown",
+      "role": "Lead Product Designer",
+      "bio": "Design systems specialist and UX researcher with 8 years in digital products."
+    },
+    {
+      "id": 3,
+      "name": "Daniel Lee",
+      "role": "Data Scientist & ML Engineer",
+      "bio": "Python and machine learning practitioner focused on applied analytics."
+    },
+    {
+      "id": 4,
+      "name": "James Carter",
+      "role": "Backend Architect",
+      "bio": "Distributed systems engineer specializing in Node.js, APIs, and databases."
+    },
+    {
+      "id": 5,
+      "name": "Sophia Miller",
+      "role": "JavaScript Educator",
+      "bio": "Full-stack developer and mentor passionate about clean JavaScript."
+    },
+    {
+      "id": 6,
+      "name": "Alex Morgan",
+      "role": "Design Systems Lead",
+      "bio": "UI architect helping product teams scale component libraries."
+    }
+  ],
+  "categories": [
+    {
+      "id": "frontend",
+      "name": "Frontend"
+    },
+    {
+      "id": "backend",
+      "name": "Backend"
+    },
+    {
+      "id": "ui-ux",
+      "name": "UI/UX Design"
+    },
+    {
+      "id": "data-science",
+      "name": "Data Science"
+    }
+  ],
+  "reviews": [
+    {
+      "id": 1,
+      "courseId": 1,
+      "author": "Sarah Johnson",
+      "rating": 5,
+      "text": "Clear explanations and practical projects. A great course for beginners."
+    },
+    {
+      "id": 2,
+      "courseId": 1,
+      "author": "Michael Brown",
+      "rating": 5,
+      "text": "I finally understand how all the core tools work together in real projects."
+    },
+    {
+      "id": 3,
+      "courseId": 1,
+      "author": "Emily Davis",
+      "rating": 4,
+      "text": "Good course with useful examples and clear structure throughout all modules."
+    },
+    {
+      "id": 4,
+      "courseId": 2,
+      "author": "Sarah Johnson",
+      "rating": 5,
+      "text": "Clear explanations and practical projects. A great course for beginners."
+    },
+    {
+      "id": 5,
+      "courseId": 2,
+      "author": "Michael Brown",
+      "rating": 5,
+      "text": "I finally understand how all the core tools work together in real projects."
+    },
+    {
+      "id": 6,
+      "courseId": 2,
+      "author": "Emily Davis",
+      "rating": 4,
+      "text": "Good course with useful examples and clear structure throughout all modules."
+    },
+    {
+      "id": 7,
+      "courseId": 3,
+      "author": "Sarah Johnson",
+      "rating": 5,
+      "text": "Clear explanations and practical projects. A great course for beginners."
+    },
+    {
+      "id": 8,
+      "courseId": 3,
+      "author": "Michael Brown",
+      "rating": 5,
+      "text": "I finally understand how all the core tools work together in real projects."
+    },
+    {
+      "id": 9,
+      "courseId": 3,
+      "author": "Emily Davis",
+      "rating": 4,
+      "text": "Good course with useful examples and clear structure throughout all modules."
+    },
+    {
+      "id": 10,
+      "courseId": 4,
+      "author": "Sarah Johnson",
+      "rating": 5,
+      "text": "Clear explanations and practical projects. A great course for beginners."
+    },
+    {
+      "id": 11,
+      "courseId": 4,
+      "author": "Michael Brown",
+      "rating": 5,
+      "text": "I finally understand how all the core tools work together in real projects."
+    },
+    {
+      "id": 12,
+      "courseId": 4,
+      "author": "Emily Davis",
+      "rating": 4,
+      "text": "Good course with useful examples and clear structure throughout all modules."
+    },
+    {
+      "id": 13,
+      "courseId": 5,
+      "author": "Sarah Johnson",
+      "rating": 5,
+      "text": "Clear explanations and practical projects. A great course for beginners."
+    },
+    {
+      "id": 14,
+      "courseId": 5,
+      "author": "Michael Brown",
+      "rating": 5,
+      "text": "I finally understand how all the core tools work together in real projects."
+    },
+    {
+      "id": 15,
+      "courseId": 5,
+      "author": "Emily Davis",
+      "rating": 4,
+      "text": "Good course with useful examples and clear structure throughout all modules."
+    },
+    {
+      "id": 16,
+      "courseId": 6,
+      "author": "Sarah Johnson",
+      "rating": 5,
+      "text": "Clear explanations and practical projects. A great course for beginners."
+    },
+    {
+      "id": 17,
+      "courseId": 6,
+      "author": "Michael Brown",
+      "rating": 5,
+      "text": "I finally understand how all the core tools work together in real projects."
+    },
+    {
+      "id": 18,
+      "courseId": 6,
+      "author": "Emily Davis",
+      "rating": 4,
+      "text": "Good course with useful examples and clear structure throughout all modules."
+    },
+    {
+      "id": 19,
+      "courseId": 7,
+      "author": "Sarah Johnson",
+      "rating": 5,
+      "text": "Clear explanations and practical projects. A great course for beginners."
+    },
+    {
+      "id": 20,
+      "courseId": 7,
+      "author": "Michael Brown",
+      "rating": 5,
+      "text": "I finally understand how all the core tools work together in real projects."
+    },
+    {
+      "id": 21,
+      "courseId": 7,
+      "author": "Emily Davis",
+      "rating": 4,
+      "text": "Good course with useful examples and clear structure throughout all modules."
+    },
+    {
+      "id": 22,
+      "courseId": 8,
+      "author": "Sarah Johnson",
+      "rating": 5,
+      "text": "Clear explanations and practical projects. A great course for beginners."
+    },
+    {
+      "id": 23,
+      "courseId": 8,
+      "author": "Michael Brown",
+      "rating": 5,
+      "text": "I finally understand how all the core tools work together in real projects."
+    },
+    {
+      "id": 24,
+      "courseId": 8,
+      "author": "Emily Davis",
+      "rating": 4,
+      "text": "Good course with useful examples and clear structure throughout all modules."
+    },
+    {
+      "id": 25,
+      "courseId": 9,
+      "author": "Sarah Johnson",
+      "rating": 5,
+      "text": "Clear explanations and practical projects. A great course for beginners."
+    },
+    {
+      "id": 26,
+      "courseId": 9,
+      "author": "Michael Brown",
+      "rating": 5,
+      "text": "I finally understand how all the core tools work together in real projects."
+    },
+    {
+      "id": 27,
+      "courseId": 9,
+      "author": "Emily Davis",
+      "rating": 4,
+      "text": "Good course with useful examples and clear structure throughout all modules."
+    },
+    {
+      "id": 28,
+      "courseId": 10,
+      "author": "Sarah Johnson",
+      "rating": 5,
+      "text": "Clear explanations and practical projects. A great course for beginners."
+    },
+    {
+      "id": 29,
+      "courseId": 10,
+      "author": "Michael Brown",
+      "rating": 5,
+      "text": "I finally understand how all the core tools work together in real projects."
+    },
+    {
+      "id": 30,
+      "courseId": 10,
+      "author": "Emily Davis",
+      "rating": 4,
+      "text": "Good course with useful examples and clear structure throughout all modules."
+    },
+    {
+      "id": 31,
+      "courseId": 11,
+      "author": "Sarah Johnson",
+      "rating": 5,
+      "text": "Clear explanations and practical projects. A great course for beginners."
+    },
+    {
+      "id": 32,
+      "courseId": 11,
+      "author": "Michael Brown",
+      "rating": 5,
+      "text": "I finally understand how all the core tools work together in real projects."
+    },
+    {
+      "id": 33,
+      "courseId": 11,
+      "author": "Emily Davis",
+      "rating": 4,
+      "text": "Good course with useful examples and clear structure throughout all modules."
+    },
+    {
+      "id": 34,
+      "courseId": 12,
+      "author": "Sarah Johnson",
+      "rating": 5,
+      "text": "Clear explanations and practical projects. A great course for beginners."
+    },
+    {
+      "id": 35,
+      "courseId": 12,
+      "author": "Michael Brown",
+      "rating": 5,
+      "text": "I finally understand how all the core tools work together in real projects."
+    },
+    {
+      "id": 36,
+      "courseId": 12,
+      "author": "Emily Davis",
+      "rating": 4,
+      "text": "Good course with useful examples and clear structure throughout all modules."
+    },
+    {
+      "id": 37,
+      "courseId": 13,
+      "author": "Sarah Johnson",
+      "rating": 5,
+      "text": "Clear explanations and practical projects. A great course for beginners."
+    },
+    {
+      "id": 38,
+      "courseId": 13,
+      "author": "Michael Brown",
+      "rating": 5,
+      "text": "I finally understand how all the core tools work together in real projects."
+    },
+    {
+      "id": 39,
+      "courseId": 13,
+      "author": "Emily Davis",
+      "rating": 4,
+      "text": "Good course with useful examples and clear structure throughout all modules."
+    },
+    {
+      "id": 40,
+      "courseId": 14,
+      "author": "Sarah Johnson",
+      "rating": 5,
+      "text": "Clear explanations and practical projects. A great course for beginners."
+    },
+    {
+      "id": 41,
+      "courseId": 14,
+      "author": "Michael Brown",
+      "rating": 5,
+      "text": "I finally understand how all the core tools work together in real projects."
+    },
+    {
+      "id": 42,
+      "courseId": 14,
+      "author": "Emily Davis",
+      "rating": 4,
+      "text": "Good course with useful examples and clear structure throughout all modules."
+    },
+    {
+      "id": 43,
+      "courseId": 15,
+      "author": "Sarah Johnson",
+      "rating": 5,
+      "text": "Clear explanations and practical projects. A great course for beginners."
+    },
+    {
+      "id": 44,
+      "courseId": 15,
+      "author": "Michael Brown",
+      "rating": 5,
+      "text": "I finally understand how all the core tools work together in real projects."
+    },
+    {
+      "id": 45,
+      "courseId": 15,
+      "author": "Emily Davis",
+      "rating": 4,
+      "text": "Good course with useful examples and clear structure throughout all modules."
+    },
+    {
+      "id": 46,
+      "courseId": 16,
+      "author": "Sarah Johnson",
+      "rating": 5,
+      "text": "Clear explanations and practical projects. A great course for beginners."
+    },
+    {
+      "id": 47,
+      "courseId": 16,
+      "author": "Michael Brown",
+      "rating": 5,
+      "text": "I finally understand how all the core tools work together in real projects."
+    },
+    {
+      "id": 48,
+      "courseId": 16,
+      "author": "Emily Davis",
+      "rating": 4,
+      "text": "Good course with useful examples and clear structure throughout all modules."
+    },
+    {
+      "id": 49,
+      "courseId": 17,
+      "author": "Sarah Johnson",
+      "rating": 5,
+      "text": "Clear explanations and practical projects. A great course for beginners."
+    },
+    {
+      "id": 50,
+      "courseId": 17,
+      "author": "Michael Brown",
+      "rating": 5,
+      "text": "I finally understand how all the core tools work together in real projects."
+    },
+    {
+      "id": 51,
+      "courseId": 17,
+      "author": "Emily Davis",
+      "rating": 4,
+      "text": "Good course with useful examples and clear structure throughout all modules."
+    },
+    {
+      "id": 52,
+      "courseId": 18,
+      "author": "Sarah Johnson",
+      "rating": 5,
+      "text": "Clear explanations and practical projects. A great course for beginners."
+    },
+    {
+      "id": 53,
+      "courseId": 18,
+      "author": "Michael Brown",
+      "rating": 5,
+      "text": "I finally understand how all the core tools work together in real projects."
+    },
+    {
+      "id": 54,
+      "courseId": 18,
+      "author": "Emily Davis",
+      "rating": 4,
+      "text": "Good course with useful examples and clear structure throughout all modules."
+    },
+    {
+      "id": 55,
+      "courseId": 19,
+      "author": "Sarah Johnson",
+      "rating": 5,
+      "text": "Clear explanations and practical projects. A great course for beginners."
+    },
+    {
+      "id": 56,
+      "courseId": 19,
+      "author": "Michael Brown",
+      "rating": 5,
+      "text": "I finally understand how all the core tools work together in real projects."
+    },
+    {
+      "id": 57,
+      "courseId": 19,
+      "author": "Emily Davis",
+      "rating": 4,
+      "text": "Good course with useful examples and clear structure throughout all modules."
+    },
+    {
+      "id": 58,
+      "courseId": 20,
+      "author": "Sarah Johnson",
+      "rating": 5,
+      "text": "Clear explanations and practical projects. A great course for beginners."
+    },
+    {
+      "id": 59,
+      "courseId": 20,
+      "author": "Michael Brown",
+      "rating": 5,
+      "text": "I finally understand how all the core tools work together in real projects."
+    },
+    {
+      "id": 60,
+      "courseId": 20,
+      "author": "Emily Davis",
+      "rating": 4,
+      "text": "Good course with useful examples and clear structure throughout all modules."
+    },
+    {
+      "id": 61,
+      "courseId": 21,
+      "author": "Sarah Johnson",
+      "rating": 5,
+      "text": "Clear explanations and practical projects. A great course for beginners."
+    },
+    {
+      "id": 62,
+      "courseId": 21,
+      "author": "Michael Brown",
+      "rating": 5,
+      "text": "I finally understand how all the core tools work together in real projects."
+    },
+    {
+      "id": 63,
+      "courseId": 21,
+      "author": "Emily Davis",
+      "rating": 4,
+      "text": "Good course with useful examples and clear structure throughout all modules."
+    },
+    {
+      "id": 64,
+      "courseId": 22,
+      "author": "Sarah Johnson",
+      "rating": 5,
+      "text": "Clear explanations and practical projects. A great course for beginners."
+    },
+    {
+      "id": 65,
+      "courseId": 22,
+      "author": "Michael Brown",
+      "rating": 5,
+      "text": "I finally understand how all the core tools work together in real projects."
+    },
+    {
+      "id": 66,
+      "courseId": 22,
+      "author": "Emily Davis",
+      "rating": 4,
+      "text": "Good course with useful examples and clear structure throughout all modules."
+    },
+    {
+      "id": 67,
+      "courseId": 23,
+      "author": "Sarah Johnson",
+      "rating": 5,
+      "text": "Clear explanations and practical projects. A great course for beginners."
+    },
+    {
+      "id": 68,
+      "courseId": 23,
+      "author": "Michael Brown",
+      "rating": 5,
+      "text": "I finally understand how all the core tools work together in real projects."
+    },
+    {
+      "id": 69,
+      "courseId": 23,
+      "author": "Emily Davis",
+      "rating": 4,
+      "text": "Good course with useful examples and clear structure throughout all modules."
+    },
+    {
+      "id": 70,
+      "courseId": 24,
+      "author": "Sarah Johnson",
+      "rating": 5,
+      "text": "Clear explanations and practical projects. A great course for beginners."
+    },
+    {
+      "id": 71,
+      "courseId": 24,
+      "author": "Michael Brown",
+      "rating": 5,
+      "text": "I finally understand how all the core tools work together in real projects."
+    },
+    {
+      "id": 72,
+      "courseId": 24,
+      "author": "Emily Davis",
+      "rating": 4,
+      "text": "Good course with useful examples and clear structure throughout all modules."
+    },
+    {
+      "id": 73,
+      "courseId": 25,
+      "author": "Sarah Johnson",
+      "rating": 5,
+      "text": "Clear explanations and practical projects. A great course for beginners."
+    },
+    {
+      "id": 74,
+      "courseId": 25,
+      "author": "Michael Brown",
+      "rating": 5,
+      "text": "I finally understand how all the core tools work together in real projects."
+    },
+    {
+      "id": 75,
+      "courseId": 25,
+      "author": "Emily Davis",
+      "rating": 4,
+      "text": "Good course with useful examples and clear structure throughout all modules."
+    },
+    {
+      "id": 76,
+      "courseId": 26,
+      "author": "Sarah Johnson",
+      "rating": 5,
+      "text": "Clear explanations and practical projects. A great course for beginners."
+    },
+    {
+      "id": 77,
+      "courseId": 26,
+      "author": "Michael Brown",
+      "rating": 5,
+      "text": "I finally understand how all the core tools work together in real projects."
+    },
+    {
+      "id": 78,
+      "courseId": 26,
+      "author": "Emily Davis",
+      "rating": 4,
+      "text": "Good course with useful examples and clear structure throughout all modules."
+    },
+    {
+      "id": 79,
+      "courseId": 27,
+      "author": "Sarah Johnson",
+      "rating": 5,
+      "text": "Clear explanations and practical projects. A great course for beginners."
+    },
+    {
+      "id": 80,
+      "courseId": 27,
+      "author": "Michael Brown",
+      "rating": 5,
+      "text": "I finally understand how all the core tools work together in real projects."
+    },
+    {
+      "id": 81,
+      "courseId": 27,
+      "author": "Emily Davis",
+      "rating": 4,
+      "text": "Good course with useful examples and clear structure throughout all modules."
+    },
+    {
+      "id": 82,
+      "courseId": 28,
+      "author": "Sarah Johnson",
+      "rating": 5,
+      "text": "Clear explanations and practical projects. A great course for beginners."
+    },
+    {
+      "id": 83,
+      "courseId": 28,
+      "author": "Michael Brown",
+      "rating": 5,
+      "text": "I finally understand how all the core tools work together in real projects."
+    },
+    {
+      "id": 84,
+      "courseId": 28,
+      "author": "Emily Davis",
+      "rating": 4,
+      "text": "Good course with useful examples and clear structure throughout all modules."
+    },
+    {
+      "id": 85,
+      "courseId": 29,
+      "author": "Sarah Johnson",
+      "rating": 5,
+      "text": "Clear explanations and practical projects. A great course for beginners."
+    },
+    {
+      "id": 86,
+      "courseId": 29,
+      "author": "Michael Brown",
+      "rating": 5,
+      "text": "I finally understand how all the core tools work together in real projects."
+    },
+    {
+      "id": 87,
+      "courseId": 29,
+      "author": "Emily Davis",
+      "rating": 4,
+      "text": "Good course with useful examples and clear structure throughout all modules."
+    },
+    {
+      "id": 88,
+      "courseId": 30,
+      "author": "Sarah Johnson",
+      "rating": 5,
+      "text": "Clear explanations and practical projects. A great course for beginners."
+    },
+    {
+      "id": 89,
+      "courseId": 30,
+      "author": "Michael Brown",
+      "rating": 5,
+      "text": "I finally understand how all the core tools work together in real projects."
+    },
+    {
+      "id": 90,
+      "courseId": 30,
+      "author": "Emily Davis",
+      "rating": 4,
+      "text": "Good course with useful examples and clear structure throughout all modules."
+    },
+    {
+      "id": 91,
+      "courseId": 31,
+      "author": "Sarah Johnson",
+      "rating": 5,
+      "text": "Clear explanations and practical projects. A great course for beginners."
+    },
+    {
+      "id": 92,
+      "courseId": 31,
+      "author": "Michael Brown",
+      "rating": 5,
+      "text": "I finally understand how all the core tools work together in real projects."
+    },
+    {
+      "id": 93,
+      "courseId": 31,
+      "author": "Emily Davis",
+      "rating": 4,
+      "text": "Good course with useful examples and clear structure throughout all modules."
+    },
+    {
+      "id": 94,
+      "courseId": 32,
+      "author": "Sarah Johnson",
+      "rating": 5,
+      "text": "Clear explanations and practical projects. A great course for beginners."
+    },
+    {
+      "id": 95,
+      "courseId": 32,
+      "author": "Michael Brown",
+      "rating": 5,
+      "text": "I finally understand how all the core tools work together in real projects."
+    },
+    {
+      "id": 96,
+      "courseId": 32,
+      "author": "Emily Davis",
+      "rating": 4,
+      "text": "Good course with useful examples and clear structure throughout all modules."
+    }
+  ],
+  "enrollments": []
+}
