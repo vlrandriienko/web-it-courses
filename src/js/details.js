@@ -83,12 +83,9 @@ function populateCourse(course) {
 
 async function init() {
   const params = new URLSearchParams(window.location.search);
-  const id = params.get('id');
-
-  if (!id) {
-    renderNotFound('Course not specified');
-    return;
-  }
+  const rawId = params.get('id');
+  const slug = params.get('course');
+  const id = rawId || SLUG_TO_ID[slug] || '1';
 
   try {
     const course = await service.getById(id);
