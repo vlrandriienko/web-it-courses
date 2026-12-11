@@ -9,8 +9,7 @@
     "start": "concurrently \"npm:api\" \"npm:dev\"",
     "build": "vite build",
     "preview": "vite preview",
-    "lint": "npm run build && eslint src/*.html dist/*.html src/*.js *.js scripts/*.mjs && npm run lint:styles",
-    "lint:styles": "stylelint \"src/scss/**/*.scss\""
+"lint": "npm run build && eslint src/*.html dist/*.html src/**/*.js *.js scripts/*.mjs && npm run lint:styles",    "lint:styles": "stylelint \"src/scss/**/*.scss\""
   },
   "devDependencies": {
     "@html-eslint/eslint-plugin": "^0.68.0",

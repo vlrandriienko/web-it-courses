@@ -1,47 +1,14 @@
-# Codeva
+# Codeva — Online IT Courses Catalog
 
-Codeva — англомовний каталог IT-курсів із чотирма сторінками: головна, каталог, деталі курсу й демонстраційна форма запису. Спільна шапка, підвал і картки курсів формуються з EJS-шаблонів. Кольори, Inter і розкладка спираються на макети WEB.fig для 360 та 1440 px.
+Codeva is an English-language IT courses catalog built across four sequential labs (Figma design, semantic HTML5, SCSS 7-1 architecture, and vanilla JavaScript ES modules with REST API integration).
 
-## Запуск і перевірка
+## Tech Stack
+- **Build tool:** Vite 5
+- **Markup & Templating:** HTML5, EJS partials, Schema.org JSON-LD
+- **Styles:** SCSS (7-1 architecture, BEM, custom mixins and functions)
+- **JavaScript:** ES6+ Modules, Class-based architecture (`HttpClient`, `ItemService`, `ListView`, `Paginator`, `FormView`)
+- **API & Data:** `axios`, `json-server` (`db.json`)
+- **Code Quality:** ESLint (`@html-eslint`) and Stylelint (`stylelint-config-standard-scss`)
 
-```sh
-npm ci
-npm run dev
-npm run lint
-npm run preview
-```
-
-`npm run lint` збирає проєкт у `dist/` і запускає ESLint та Stylelint. `npm run preview` відкриває локальний перегляд цієї збірки.
-
-## Структура SCSS 7–1
-
-Vite компілює `src/scss/main.scss`, підключений на всіх чотирьох сторінках.
-
-| Папка | Вміст |
-| --- | --- |
-| `abstracts` | Токени, функції `rem` і `tint`, міксини `media-up`, `container`, `grid`, `flex`, `text-style` |
-| `base` | Скидання, типографіка та стилі доступності |
-| `components` | BEM-стилі кнопок, карток, форми та панелі фільтрів |
-| `layout` | Контейнер, шапка, навігація, підвал і сітка курсів |
-| `pages` | Розкладки головної, каталогу, деталей і запису |
-| `themes` | Кольорові CSS-змінні основної теми |
-| `vendors` | Локальне підключення Inter |
-
-Mobile-first розкладка використовує `min-width` на 360, 768 і 1280 px. Сітка курсів має одну, дві та три колонки залежно від ширини. Картки використовують `picture` з WebP, JPG-фолбеком, `srcset` та `sizes`, узгодженим із розкладкою.
-
-## Кастомна сітка
-
-- `container($max-width, $gutter)` центрує вміст, обмежує зовнішню ширину контейнера і задає бічні поля. За замовчуванням поля адаптуються до ширини екрана.
-- `row($gutter, $row-gutter)` створює Flexbox-рядок з перенесенням елементів і керує проміжками між картками. Якщо другий аргумент пропущено, вертикальний і горизонтальний проміжки однакові.
-- `col($span, $total: 12)` задає частку, яку займає прямий елемент рядка, і враховує горизонтальний проміжок у розрахунку ширини.
-
-На головній і в каталозі використано `col(12)` для однієї картки в ряд, `col(6)` від 768 px і `col(4)` від 1280 px. Проміжки між картками становлять 24 px.
-
-## Утиліти, друк і анімації
-
-- `u-mt-4` додає 16 px відступу зверху, `u-mb-6` додає 24 px знизу, а `u-p-3` додає 12 px з усіх боків усередині елемента. SCSS генерує ці класи зі спільної шкали відступів.
-- `u-hidden` повністю приховує елемент. `visually-hidden` залишає текст доступним для екранних читачів, як у підписі мобільного меню.
-- Для друку натисни `Ctrl+P`. Версія для паперу має білий фон, темний текст і компактні картки. Вона приховує меню, кнопки, фільтри й поля форми.
-- `motion-appear` проявляє елемент із легким масштабуванням, `motion-fade` змінює лише прозорість, а `motion-slide` плавно підіймає елемент. На головній ці ефекти видно у вступі, а в каталозі плавно з’являється сітка курсів. Міксин `transition` використовується для підняття картки при наведенні та легкого зсуву кнопки при натисканні. Налаштування зменшеного руху вимикає ці ефекти.
 
 [GitHub Pages проєкту](https://vlrandriienko.github.io/web-it-courses/)
